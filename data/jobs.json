@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T21:32:42.047140+00:00",
-  "total_jobs": 310,
+  "last_updated": "2026-12-13T20:54:43.375456+00:00",
+  "total_jobs": 320,
   "jobs": [
     {
       "id": "c802ef0ff1651b62",
@@ -51,31 +51,6 @@
       "company_website": "https://adzuna.com",
       "careers_email": "careers@adzuna.com",
       "jobs_email": "jobs@adzuna.com"
-    },
-    {
-      "id": "dddcf512096c330d",
-      "title": "Senior Motion Designer",
-      "company": "Fanatics Betting & Gaming",
-      "location": "New York",
-      "country": "United Kingdom",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Perfect for an experienced motion designer who can establish standards and mentor others in creating high-quality animations. What you will do Lead motion design for sportsbook mobile experiences Set motion direction for initiatives and develop concepts Partner with engineers to develop clear motion specifications What they look for Experience with motion design for mobile products Skill in creating transitions, micro-interactions, and feedback… Full job description and one-click apply on Keywo…",
-      "salary": "$44,007 – $44,007",
-      "salary_min": 44007.14,
-      "salary_max": 44007.14,
-      "date_posted": "2026-12-02T15:03:00+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.uk/jobs/details/5986402915?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.co.uk",
-      "company_linkedin": "https://www.linkedin.com/company/fanatics-betting---gaming",
-      "company_twitter": "https://twitter.com/search?q=Fanatics%20Betting%20%26%20Gaming+hiring",
-      "company_website": "https://adzuna.co.uk",
-      "careers_email": "careers@adzuna.co.uk",
-      "jobs_email": "jobs@adzuna.co.uk"
     },
     {
       "id": "f7236c94546bc4e5",
@@ -132,7 +107,32 @@
       "jobs_email": "jobs@adzuna.co.uk"
     },
     {
-      "id": "068542641d172c37",
+      "id": "925e1cdc166bccfb",
+      "title": "Droga5 Senior Designer, Motion Graphics",
+      "company": "Accenture",
+      "location": "US",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Who we are Droga5, part of Accenture Song, is a creative agency with offices in New York, London, Dublin, Tokyo and São Paulo. From integrated communications and experience innovation to business design, Droga5 exists to build and sustain the most influential brands of the 21st century through creativity. Droga5 was founded in 2006 and has been recognized as Agency of the Year more than 25 times and was named both Ad Age and Adweek’s Agency of the Decade (2010–2019). Visit Droga5.com or @droga5…",
+      "salary": "$70,350 – $154,800",
+      "salary_min": 70350,
+      "salary_max": 154800,
+      "date_posted": "2026-12-13T01:50:19+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.com/details/6002199201?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.com",
+      "company_linkedin": "https://www.linkedin.com/company/accenture",
+      "company_twitter": "https://twitter.com/search?q=Accenture+hiring",
+      "company_website": "https://adzuna.com",
+      "careers_email": "careers@adzuna.com",
+      "jobs_email": "jobs@adzuna.com"
+    },
+    {
+      "id": "f1dd7800b610a933",
       "title": "Motion Graphics Designer (After Effects)",
       "company": "Workada",
       "location": "Arizona City",
@@ -145,7 +145,7 @@
       "salary_max": 74648.86,
       "date_posted": "2026-12-12T09:43:46+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6001346671?se=Ygvxa3P28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=158F9610A94A8784CF9B20281A33E86DBEFDD074",
+      "apply_url": "https://www.adzuna.com/land/ad/6001346671?se=8Hg4LTf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=158F9610A94A8784CF9B20281A33E86DBEFDD074",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -155,6 +155,33 @@
       "company_domain": "adzuna.com",
       "company_linkedin": "https://www.linkedin.com/company/workada",
       "company_twitter": "https://twitter.com/search?q=Workada+hiring",
+      "company_website": "https://adzuna.com",
+      "careers_email": "careers@adzuna.com",
+      "jobs_email": "jobs@adzuna.com"
+    },
+    {
+      "id": "0f86f441af1affcf",
+      "title": "Motion Designer",
+      "company": "HH Global",
+      "location": "US",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "work_type": "Remote",
+      "description": "Motion Designer - Job description HH Global is seeking a mid-level Motion Designer to work remotely, supporting a client based in the United States. This position works closely with the Design Lead and directly with clients to deliver quality marketing collateral, social, video and motion graphics, and presentations. They will develop and elevate new and existing collateral across various digital and print media, meeting short turnaround times and managing multiple projects and deadlines. They …",
+      "salary": "$54,491 – $54,491",
+      "salary_min": 54491.65,
+      "salary_max": 54491.65,
+      "date_posted": "2026-12-12T05:22:08+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.com/details/6000991215?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [
+        "Motion Graphics"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.com",
+      "company_linkedin": "https://www.linkedin.com/company/hh-global",
+      "company_twitter": "https://twitter.com/search?q=HH%20Global+hiring",
       "company_website": "https://adzuna.com",
       "careers_email": "careers@adzuna.com",
       "jobs_email": "jobs@adzuna.com"
@@ -185,7 +212,7 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "fe5672c54ac5ef5f",
+      "id": "b54de757115ed41e",
       "title": "Motion Designer (Remote)",
       "company": "Workada",
       "location": "Northlake",
@@ -198,7 +225,7 @@
       "salary_max": 71791.3,
       "date_posted": "2026-12-11T09:46:58+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5999838965?se=2Bt0bHP28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=F0695622A9812E0CACD2E3C6E46F4DF78E1D8195",
+      "apply_url": "https://www.adzuna.com/land/ad/5999838965?se=oNGnLTf38RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=F0695622A9812E0CACD2E3C6E46F4DF78E1D8195",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -315,7 +342,7 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "40180be92e339063",
+      "id": "87f98a8b26d5326e",
       "title": "Motion Graphics Editor (After Effects & Premiere Pro)",
       "company": "Workada",
       "location": "Omaha",
@@ -328,7 +355,7 @@
       "salary_max": 55735.22,
       "date_posted": "2026-12-10T18:44:55+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5998664882?se=2BM6bXP28RG4J7NKyxPhew&utm_medium=api&utm_source=435b7a0e&v=F0278698D1511295C83406A5E92010E8BC3C022C",
+      "apply_url": "https://www.adzuna.com/land/ad/5998664882?se=IF8DLjf38RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=F0278698D1511295C83406A5E92010E8BC3C022C",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -343,7 +370,7 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "72025ad4172fae5d",
+      "id": "49ebd2ee560c72e1",
       "title": "Motion Graphics Animator (After Effects)",
       "company": "Workada",
       "location": "Tallahassee",
@@ -356,7 +383,7 @@
       "salary_max": 59834.75,
       "date_posted": "2026-12-10T18:35:36+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5998658803?se=2BM6bXP28RG4J7NKyxPhew&utm_medium=api&utm_source=435b7a0e&v=BBFA5B8620B12B2152580C8DF6580AD61B01F3A0",
+      "apply_url": "https://www.adzuna.com/land/ad/5998658803?se=IF8DLjf38RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=BBFA5B8620B12B2152580C8DF6580AD61B01F3A0",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -371,20 +398,20 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "229f3cf5ce24b868",
+      "id": "23315e342a1203f3",
       "title": "2D Animator (After Effects)",
       "company": "Workada",
-      "location": "Pensacola",
+      "location": "Fort Worth",
       "country": "United States",
       "employment_type": "Freelance / Contract",
       "work_type": "Remote",
       "description": "Job Description Remote | Contract | Video \\n Get paid to record about an hour of the real work you already do in Adobe Premiere Pro, Adobe After Effects, or Vidyard. \\n We're looking for experienced video editors, motion designers, and video marketers to record themselves doing genuine, professional work in Adobe Premiere Pro, Adobe After Effects, or Vidyard. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings h…",
-      "salary": "$61,174 – $61,174",
-      "salary_min": 61174.01,
-      "salary_max": 61174.01,
+      "salary": "$60,693 – $60,693",
+      "salary_min": 60693.03,
+      "salary_max": 60693.03,
       "date_posted": "2026-12-10T18:07:25+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5998634184?se=2BM6bXP28RG4J7NKyxPhew&utm_medium=api&utm_source=435b7a0e&v=DCF3C607257406EEE3A5332A998AC61536438FA4",
+      "apply_url": "https://www.adzuna.com/land/ad/5998634184?se=IF8DLjf38RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=DCF3C607257406EEE3A5332A998AC61536438FA4",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -476,7 +503,7 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "7bb4d87eb9dd87cb",
+      "id": "17b83dd049df010b",
       "title": "Motion Graphics Designer",
       "company": "Vivint",
       "location": "Cedar Pass",
@@ -489,7 +516,7 @@
       "salary_max": 61774.04,
       "date_posted": "2026-12-06T08:22:49+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5992396180?se=yM5bbnP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=AF8023A3060190B27C307A9DE8E25556AD69D70D",
+      "apply_url": "https://www.adzuna.com/land/ad/5992396180?se=IrXILjf38RG8h5PdjmeZVQ&utm_medium=api&utm_source=435b7a0e&v=AF8023A3060190B27C307A9DE8E25556AD69D70D",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -526,31 +553,6 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "0714a0a98647608f",
-      "title": "Animator",
-      "company": "Light & Wonder",
-      "location": "Chicago",
-      "country": "United States",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Gaming: Welcome to the world of land-based gaming. At Light & Wonder, it’s all about the games, and our Gaming team builds cutting-edge technology, products, and content for the most iconic casinos and operators across the globe. Position Summary Welcome to the world of land-based gaming. At Light & Wonder, it’s all about the games, and our Gaming team builds cutting-edge technology, products, and content for the most iconic casinos and operators across the globe. The Animator will be responsib…",
-      "salary": "$86,356 – $86,356",
-      "salary_min": 86356.68,
-      "salary_max": 86356.68,
-      "date_posted": "2026-12-06T06:34:17+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/details/5992266265?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.com",
-      "company_linkedin": "https://www.linkedin.com/company/light---wonder",
-      "company_twitter": "https://twitter.com/search?q=Light%20%26%20Wonder+hiring",
-      "company_website": "https://adzuna.com",
-      "careers_email": "careers@adzuna.com",
-      "jobs_email": "jobs@adzuna.com"
-    },
-    {
       "id": "1ce4e0b9879553c2",
       "title": "Motion Graphics Designer",
       "company": "Monster Energy",
@@ -576,7 +578,7 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "6328f7899e092ae4",
+      "id": "8ad5ca894a51e5d5",
       "title": "Video Editor and Motion Graphics Designer",
       "company": "Insight Global",
       "location": "Grand Central",
@@ -589,7 +591,7 @@
       "salary_max": 92841.7,
       "date_posted": "2026-12-05T08:55:10+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5991205879?se=yM5bbnP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=A4E33128ECAF3B408022914A056AA02F7935DD4E",
+      "apply_url": "https://www.adzuna.com/land/ad/5991205879?se=IrXILjf38RG8h5PdjmeZVQ&utm_medium=api&utm_source=435b7a0e&v=A4E33128ECAF3B408022914A056AA02F7935DD4E",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -600,33 +602,6 @@
       "company_domain": "adzuna.com",
       "company_linkedin": "https://www.linkedin.com/company/insight-global",
       "company_twitter": "https://twitter.com/search?q=Insight%20Global+hiring",
-      "company_website": "https://adzuna.com",
-      "careers_email": "careers@adzuna.com",
-      "jobs_email": "jobs@adzuna.com"
-    },
-    {
-      "id": "e43caac3aaa90f60",
-      "title": "USCC AI Motion Graphics and Multimedia Designer",
-      "company": "Citigroup",
-      "location": "Jacksonville",
-      "country": "United States",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "The USCC AI Motion Graphics and Multimedia Designer, Assistant Vice President, is a member of the USCC central AI team that is responsible for shaping and governing a portfolio of AI initiatives across the USCC business. This role plays a critical part driving AI portfolio communications and change efforts that drive alignment, engagement, and AI fluency across USCC. Responsibilities: Conceptualize and create high-gloss, executive-quality motion graphic videos that bring complex ideas, strateg…",
-      "salary": "$100,878 – $100,878",
-      "salary_min": 100878.23,
-      "salary_max": 100878.23,
-      "date_posted": "2026-12-05T08:19:24+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/details/5991148048?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [
-        "Motion Graphics"
-      ],
-      "experience": "",
-      "company_domain": "adzuna.com",
-      "company_linkedin": "https://www.linkedin.com/company/citigroup",
-      "company_twitter": "https://twitter.com/search?q=Citigroup+hiring",
       "company_website": "https://adzuna.com",
       "careers_email": "careers@adzuna.com",
       "jobs_email": "jobs@adzuna.com"
@@ -682,7 +657,7 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "ea2117b7bbcc3243",
+      "id": "072a3033734b3b0d",
       "title": "Motion Graphics Designer and Animator - Feature",
       "company": "Sony Pictures Entertainment",
       "location": "Pico Heights",
@@ -695,7 +670,7 @@
       "salary_max": 190282.53,
       "date_posted": "2026-12-02T07:59:17+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5986203008?se=ulbmbnP28RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=49516FD308920AE2C1F0A48D586AB16075FB38AC",
+      "apply_url": "https://www.adzuna.com/land/ad/5986203008?se=lAtLLzf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=49516FD308920AE2C1F0A48D586AB16075FB38AC",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -761,7 +736,7 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "ed3b02daec65ff6f",
+      "id": "3232599d40275b5a",
       "title": "Motion Design Intern",
       "company": "TAIT Towers",
       "location": "Magnolia Park",
@@ -774,7 +749,7 @@
       "salary_max": 96871.91,
       "date_posted": "2026-11-29T08:05:48+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5982613412?se=ulbmbnP28RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=274A764DD469B85676669FC81889B63E0735490E",
+      "apply_url": "https://www.adzuna.com/land/ad/5982613412?se=lAtLLzf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=274A764DD469B85676669FC81889B63E0735490E",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -890,7 +865,7 @@
       "jobs_email": "jobs@adzuna.com"
     },
     {
-      "id": "01de7899a388390a",
+      "id": "8f1813210c8b90de",
       "title": "Motion Graphics Designer (Remote)",
       "company": "Workada",
       "location": "Atlanta",
@@ -903,7 +878,7 @@
       "salary_max": 58352.06,
       "date_posted": "2026-11-25T23:21:38+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5979066533?se=ulbmbnP28RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=55399CE923B66212A9E3873BEF105ECA78E61DD7",
+      "apply_url": "https://www.adzuna.com/land/ad/5979066533?se=lAtLLzf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=55399CE923B66212A9E3873BEF105ECA78E61DD7",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -916,6 +891,399 @@
       "company_website": "https://adzuna.com",
       "careers_email": "careers@adzuna.com",
       "jobs_email": "jobs@adzuna.com"
+    },
+    {
+      "id": "dc3aa86e2d5d620e",
+      "title": "Ai & Motion Designer @ Yoox",
+      "company": "YOOX NET-A-PORTER GROUP",
+      "location": "Milano",
+      "country": "Italy",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "LuxExperience is the leading digital, multi-brand luxury group and the online shopping destination for luxury enthusiasts worldwide. LuxExperience operates a portfolio of some of the most distinguished store brands in digital luxury and creates communities for luxury enthusiasts with unique digital and physical experiences. Mytheresa, NET-A-PORTER and MR PORTER, jointly comprising the luxury segments of LuxExperience, offer highly curated edits of the most prestigious luxury brands across the w…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-13T18:26:26+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.it/details/6002756744?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.it",
+      "company_linkedin": "https://www.linkedin.com/company/yoox-net-a-porter-group",
+      "company_twitter": "https://twitter.com/search?q=YOOX%20NET-A-PORTER%20GROUP+hiring",
+      "company_website": "https://adzuna.it",
+      "careers_email": "careers@adzuna.it",
+      "jobs_email": "jobs@adzuna.it"
+    },
+    {
+      "id": "a1fe1f9c369ce319",
+      "title": "Graphic, Motion & Digital Designers",
+      "company": "Costello Medical",
+      "location": "Bristol",
+      "country": "United Kingdom",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "A talented designer with strong attention to detail who enjoys creating clear scientific communications. What you will do Develop diverse creative projects from concept to production Create brand development, infographics, and event materials Produce video content, animations, and interactive materials Communicate scientific content clearly through design Support both commercial and pro bono projects What they look for Degree-level qualification… Full job description and one-click apply on Keyw…",
+      "salary": "$39,807 – $39,807",
+      "salary_min": 39807.18,
+      "salary_max": 39807.18,
+      "date_posted": "2026-12-13T15:07:37+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.uk/jobs/details/6002667536?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.co.uk",
+      "company_linkedin": "https://www.linkedin.com/company/costello-medical",
+      "company_twitter": "https://twitter.com/search?q=Costello%20Medical+hiring",
+      "company_website": "https://adzuna.co.uk",
+      "careers_email": "careers@adzuna.co.uk",
+      "jobs_email": "jobs@adzuna.co.uk"
+    },
+    {
+      "id": "71b5d89bc26a8666",
+      "title": "Senior Motion Designer & Video Storyteller | Hybrid",
+      "company": "McCann",
+      "location": "Madrid",
+      "country": "Spain",
+      "employment_type": "Full-time",
+      "work_type": "Hybrid",
+      "description": "McCann busca un/a Video Editor especializado/a en Motion Graphics para incorporarse a tiempo completo en Madrid. La posición combina edición de vídeo, storytelling y diseño de motion graphics para case studies, campañas de marca y otros contenidos audiovisuales, con atención al enfoque artístico y a las especificaciones técnicas. Se requieren entre 7 y 10 años de experiencia, dominio de Premiere, buen manejo de After Effects y nivel C1 de inglés. J-18808-Ljbffr",
+      "salary": "$35,000 – $50,000",
+      "salary_min": 35000,
+      "salary_max": 50000,
+      "date_posted": "2026-12-13T13:23:56+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.es/details/6002482157?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [
+        "After Effects",
+        "Motion Graphics"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.es",
+      "company_linkedin": "https://www.linkedin.com/company/mccann",
+      "company_twitter": "https://twitter.com/search?q=McCann+hiring",
+      "company_website": "https://adzuna.es",
+      "careers_email": "careers@adzuna.es",
+      "jobs_email": "jobs@adzuna.es"
+    },
+    {
+      "id": "5f3c61fbd8b7fc9c",
+      "title": "Motion Designer",
+      "company": "Scopely",
+      "location": "Barcelona",
+      "country": "Spain",
+      "employment_type": "Full-time",
+      "work_type": "Hybrid",
+      "description": "Scopely is looking for a talented Senior Motion Designer to join our Marketing Creative Services team, Flamed, in our Barcelona office, working on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play, every day, whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting mi…",
+      "salary": "$40,000 – $56,000",
+      "salary_min": 40000,
+      "salary_max": 56000,
+      "date_posted": "2026-12-13T13:17:03+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.es/details/6002477162?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.es",
+      "company_linkedin": "https://www.linkedin.com/company/scopely",
+      "company_twitter": "https://twitter.com/search?q=Scopely+hiring",
+      "company_website": "https://adzuna.es",
+      "careers_email": "careers@adzuna.es",
+      "jobs_email": "jobs@adzuna.es"
+    },
+    {
+      "id": "08e41ca186f6289d",
+      "title": "Senior Game Marketing Motion Designer",
+      "company": "Scopely",
+      "location": "Barcelona",
+      "country": "Spain",
+      "employment_type": "Internship",
+      "work_type": "Hybrid",
+      "description": "Scopely is seeking a Senior Motion Designer for Flamed, its in-house creative agency, at the Barcelona office on a hybrid basis. The international team creates marketing assets for Scopely games, and this role will support multiple titles across the portfolio, depending on business needs. You will lead motion design projects from brief and art direction through final delivery, help shape game brand identities, and collaborate on storyboards and animatics. J-18808-Ljbffr",
+      "salary": "$40,000 – $56,000",
+      "salary_min": 40000,
+      "salary_max": 56000,
+      "date_posted": "2026-12-13T13:08:30+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.es/details/6002471268?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.es",
+      "company_linkedin": "https://www.linkedin.com/company/scopely",
+      "company_twitter": "https://twitter.com/search?q=Scopely+hiring",
+      "company_website": "https://adzuna.es",
+      "careers_email": "careers@adzuna.es",
+      "jobs_email": "jobs@adzuna.es"
+    },
+    {
+      "id": "63a82835501cbe3f",
+      "title": "Senior AI Motion Designer, Silvie",
+      "company": "Pontosense",
+      "location": "Toronto",
+      "country": "Canada",
+      "employment_type": "Full-time",
+      "work_type": "Hybrid",
+      "description": "Creative | Toronto or Waterloo, hybrid | Reports to the CEO Compensation: $85,000 to $115,000 CAD base salary, plus the opportunity for equity We're building the Nike of senior care. We need the person who makes people feel it. Every family hits the moment. The call that Mom fell. The worry that Dad is alone. Silvie is how families stop worrying: a small radar sensor that notices a fall, a change in breathing, or a quiet day that isn't normal. No cameras. Nothing to wear. Just peace of mind. Ou…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-13T12:34:56+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.ca/details/6002769759?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.ca",
+      "company_linkedin": "https://www.linkedin.com/company/pontosense",
+      "company_twitter": "https://twitter.com/search?q=Pontosense+hiring",
+      "company_website": "https://adzuna.ca",
+      "careers_email": "careers@adzuna.ca",
+      "jobs_email": "jobs@adzuna.ca"
+    },
+    {
+      "id": "7bec3f16fe34f17b",
+      "title": "Servo & Motion Control Application Engineer",
+      "company": "ABB",
+      "location": "España",
+      "country": "Spain",
+      "employment_type": "Internship",
+      "work_type": "On-site",
+      "description": "At ABB , we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This position reports to: Marketing Manager __ Your Role and Responsibilities In this role, you will have the opportunity to provide high-level technical and application support in Motion Control, working with customers, partners and internal teams to solve complex automat…",
+      "salary": "$36,000 – $36,000",
+      "salary_min": 36000,
+      "salary_max": 36000,
+      "date_posted": "2026-12-13T11:28:24+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.es/details/6002353785?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.es",
+      "company_linkedin": "https://www.linkedin.com/company/abb",
+      "company_twitter": "https://twitter.com/search?q=ABB+hiring",
+      "company_website": "https://adzuna.es",
+      "careers_email": "careers@adzuna.es",
+      "jobs_email": "jobs@adzuna.es"
+    },
+    {
+      "id": "d7b8943cccc97cbb",
+      "title": "Social Editor & Motion Graphics",
+      "company": "Whalar Group",
+      "location": "London",
+      "country": "United Kingdom",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Job Title: Social Editor & Motion Graphics Work Location: Farringdon, London Start Date : February 2027 Whalar, part of Accenture Song is the leading, most awarded Creator and Social agency. We transform brands into cultural drivers by unlocking the full creative power of Creators. We go beyond the conventional social and influencer strategy. We have the technology and methodology to tap into the beating pulse of communities, listen to nuances that move culture, and connect brands in ways that …",
+      "salary": "$52,412 – $52,412",
+      "salary_min": 52412.45,
+      "salary_max": 52412.45,
+      "date_posted": "2026-12-13T10:13:44+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.uk/jobs/details/6002312297?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [
+        "Motion Graphics"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.uk",
+      "company_linkedin": "https://www.linkedin.com/company/whalar-group",
+      "company_twitter": "https://twitter.com/search?q=Whalar%20Group+hiring",
+      "company_website": "https://adzuna.co.uk",
+      "careers_email": "careers@adzuna.co.uk",
+      "jobs_email": "jobs@adzuna.co.uk"
+    },
+    {
+      "id": "61c6633f67fe95bd",
+      "title": "Senior Motion Designer (6m FTC)",
+      "company": "Dept",
+      "location": "Toronto",
+      "country": "Canada",
+      "employment_type": "Full-time",
+      "work_type": "Hybrid",
+      "description": "Senior Motion Designer (6m FTC) Toronto or Vancouver, Hybrid DEPT® is a Growth Invention company built to help the world’s most ambitious brands grow faster. Operating at the intersection of technology and marketing, our 4,000 specialists deliver growth invention services across Brand & Media, Experience, Commerce, CRM, and Technology & Data. We’re 50|50 tech and marketing, partner-led, and first to move. Clients include Google, Lufthansa, Meta, eBay, and OpenAI. We have been certified B Corp a…",
+      "salary": "$75,000 – $85,000",
+      "salary_min": 75000,
+      "salary_max": 85000,
+      "date_posted": "2026-12-13T05:50:13+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.ca/details/6002399527?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.ca",
+      "company_linkedin": "https://www.linkedin.com/company/dept",
+      "company_twitter": "https://twitter.com/search?q=Dept+hiring",
+      "company_website": "https://adzuna.ca",
+      "careers_email": "careers@adzuna.ca",
+      "jobs_email": "jobs@adzuna.ca"
+    },
+    {
+      "id": "4e25c390ed26b159",
+      "title": "Stage - Motion Graphic Designer - Graphic Designer H/F",
+      "company": "PSA Retail France SAS",
+      "location": "Vélizy-Villacoublay",
+      "country": "France",
+      "employment_type": "Internship",
+      "work_type": "On-site",
+      "description": "Détail du poste Work along side the design team contribute creatively to the Stellantis Design Studio live internal and external projects, design research and other studio creative activities. Le profil recherché KEY SKILLS Sketching, Story boarding, Rendering, Logo design, Graphism, Motion creation PROfiCIENCY Blender, Alias, Vred, Ppt, Illustrator, Indesign, After effects ppt, Illustrator, figma. Unreal, Aftereffects Working knowledge of Midjourney, Vizcom, Runway and open to using new AI too…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-13T05:14:24+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.fr/details/6002064498?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [
+        "After Effects",
+        "Blender",
+        "Illustrator",
+        "Figma"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.fr",
+      "company_linkedin": "https://www.linkedin.com/company/psa-retail-france-sas",
+      "company_twitter": "https://twitter.com/search?q=PSA%20Retail%20France%20SAS+hiring",
+      "company_website": "https://adzuna.fr",
+      "careers_email": "careers@adzuna.fr",
+      "jobs_email": "jobs@adzuna.fr"
+    },
+    {
+      "id": "df8577f868a5ceea",
+      "title": "Interv Intervenants Graphisme - Motion Design - Multimédia H/F",
+      "company": "CDD",
+      "location": "France",
+      "country": "France",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Rejoignez l'aventure Icademie ! Icademie est un acteur reconnu de la formation à distance, membre du groupe Eureka Education. Depuis plus de 20 ans, nous accompagnons chaque année plusieurs milliers d'apprenants dans la réalisation de leurs projets professionnels grâce à un modèle pédagogique flexible, humain et innovant. Dans le cadre du développement de nos formation nous constituons un vivier de tuteurs / tutrices, créateurs de contenus de cours, Jurys afin d'accompagner nos futurs apprenant…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-13T04:39:55+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.fr/details/6001977503?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.fr",
+      "company_linkedin": "https://www.linkedin.com/company/cdd",
+      "company_twitter": "https://twitter.com/search?q=CDD+hiring",
+      "company_website": "https://adzuna.fr",
+      "careers_email": "careers@adzuna.fr",
+      "jobs_email": "jobs@adzuna.fr"
+    },
+    {
+      "id": "178a1505ef3e20d2",
+      "title": "Remote Senior Motion & Multimedia Designer",
+      "company": "Bionic Talent",
+      "location": "South Africa",
+      "country": "South Africa",
+      "employment_type": "Full-time",
+      "work_type": "Remote",
+      "description": "Bionic Talent is seeking a Senior Media Designer for its US-based digital marketing agency client, which serves healthcare, medical, and dental equipment manufacturers. You will shape campaign concepts, create assets for digital and social channels, produce and edit video, and manage multiple projects from brief to delivery. Applicants should bring 8–10 years of relevant experience, a strong portfolio, advanced Adobe Creative Cloud and Figma skills, and hands-on ClickUp experience. J-18808-Ljbf…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-13T01:19:03+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6001736196?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=F8ADC0605A2429A0D6C67EB9B1066A581D31BFB8",
+      "visa_sponsorship": null,
+      "skills": [
+        "Figma"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.za",
+      "company_linkedin": "https://www.linkedin.com/company/bionic-talent",
+      "company_twitter": "https://twitter.com/search?q=Bionic%20Talent+hiring",
+      "company_website": "https://adzuna.co.za",
+      "careers_email": "careers@adzuna.co.za",
+      "jobs_email": "jobs@adzuna.co.za"
+    },
+    {
+      "id": "29d191e8be20950d",
+      "title": "Remote Creative 3D Motion Designer & Visual Storyteller",
+      "company": "Black Camel Productions",
+      "location": "Cape Town City Centre",
+      "country": "South Africa",
+      "employment_type": "Full-time",
+      "work_type": "Remote",
+      "description": "Black Camel Agency is seeking a 3D artist and designer who can turn complex cybersecurity and B2B technology briefs into distinctive visual concepts, not just build assets. You will develop visual directions, moodboards, style frames, storyboards and animatics, then create and finish films, explainers and social or demand-generation content. The work blends 3D with live action, motion graphics, stock and AI footage. J-18808-Ljbffr",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-13T00:59:10+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6001700130?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=F6040BA63EDC2884343D86425E5C535C07567EAD",
+      "visa_sponsorship": null,
+      "skills": [
+        "Motion Graphics"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.za",
+      "company_linkedin": "https://www.linkedin.com/company/black-camel-productions",
+      "company_twitter": "https://twitter.com/search?q=Black%20Camel%20Productions+hiring",
+      "company_website": "https://adzuna.co.za",
+      "careers_email": "careers@adzuna.co.za",
+      "jobs_email": "jobs@adzuna.co.za"
+    },
+    {
+      "id": "902b225e272e8bf0",
+      "title": "Game Character Animator — Hybrid Work & Growth",
+      "company": "Placements24",
+      "location": "Benoni",
+      "country": "South Africa",
+      "employment_type": "Full-time",
+      "work_type": "Remote",
+      "description": "Placements24 seeks a skilled Animator in Benoni to bring characters and environments to life with dynamic motion for its latest projects. This hybrid role blends on-site collaboration with remote flexibility, inviting you to contribute your talents effectively. You will create high-quality character animations, cutscenes, and in-game motion, collaborating with art and design teams to achieve the desired visual style and implement animations in the game engine. J-18808-Ljbffr",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-13T00:57:25+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6001691764?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=8718E20D996A8FBF75AC667FDD7EB7664ACB6A8E",
+      "visa_sponsorship": null,
+      "skills": [
+        "Character Animation"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.za",
+      "company_linkedin": "https://www.linkedin.com/company/placements24",
+      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
+      "company_website": "https://adzuna.co.za",
+      "careers_email": "careers@adzuna.co.za",
+      "jobs_email": "jobs@adzuna.co.za"
+    },
+    {
+      "id": "5dc072dc49a383d5",
+      "title": "Multimedia Storytelling & Motion Design Specialist",
+      "company": "Pillangó Placements",
+      "location": "South Africa",
+      "country": "South Africa",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Pillango Placements is seeking a creative designer to bring brands, products and campaigns to life through visual storytelling for diverse South African audiences. The role spans digital, social media, print and traditional marketing, with work ranging from creative concepts and customer journeys to campaign collateral. You will also produce animations, motion graphics, short-form videos and product explainers, adapting work for different brands while maintaining consistency and accuracy. J-188…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-13T00:57:23+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6001691553?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=BB88E93B7DDAA9B261427FDC548A52529F8BC05B",
+      "visa_sponsorship": null,
+      "skills": [
+        "Motion Graphics"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.za",
+      "company_linkedin": "https://www.linkedin.com/company/pillang--placements",
+      "company_twitter": "https://twitter.com/search?q=Pillang%C3%B3%20Placements+hiring",
+      "company_website": "https://adzuna.co.za",
+      "careers_email": "careers@adzuna.co.za",
+      "jobs_email": "jobs@adzuna.co.za"
     },
     {
       "id": "0a9b29078b6cb234",
@@ -943,6 +1311,56 @@
       "jobs_email": "jobs@adzuna.in"
     },
     {
+      "id": "fc51b5635a55a64d",
+      "title": "Motion Designer",
+      "company": "Make ID",
+      "location": "Campinas",
+      "country": "Brazil",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Traga o seu talento para o nosso time! Venha trabalhar na Make num ambiente criativo, com uma equipe multidisciplinar experiente e diversificada, atuando de todos os lugares e atendendo a grandes marcas multinacionais líderes em seus segmentos. Responsabilidades: - Animar nossos vídeos e vinhetas através de Motion, considerando que alguns poderão ser sobreposições integradas com live action, e outros vídeos animados; - Garantir visão criativa ao processo de edição, trazendo seu próprio estilo p…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-12T22:16:48+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.com.br/details/6001896865?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.com.br",
+      "company_linkedin": "https://www.linkedin.com/company/make-id",
+      "company_twitter": "https://twitter.com/search?q=Make%20ID+hiring",
+      "company_website": "https://adzuna.com.br",
+      "careers_email": "careers@adzuna.com.br",
+      "jobs_email": "jobs@adzuna.com.br"
+    },
+    {
+      "id": "4de8e36616029060",
+      "title": "Estagiário(a) de Motion Design",
+      "company": "Jüssi",
+      "location": "São Paulo",
+      "country": "Brazil",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "PRAZER, MOTIONS E com essa breve explicação, vamos conhecer um pouco mais sobre a vaga? Você gosta de audiovisual e quer aprender mais sobre ferramentas e formatos digitais? O Estagiário de Motion Design é a pessoa que vai auxiliar no desenvolvimento das peças que são veiculadas em diversos canais. Para fazer parte desse time precisa ter vontade de evoluir sempre e facilidade no aprendizado constante de novas ferramentas e processos, pois nós estaremos aqui para te ensinar tudinho. Se você se i…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-12T22:16:47+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.com.br/details/6001896738?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.com.br",
+      "company_linkedin": "https://www.linkedin.com/company/j-ssi",
+      "company_twitter": "https://twitter.com/search?q=J%C3%BCssi+hiring",
+      "company_website": "https://adzuna.com.br",
+      "careers_email": "careers@adzuna.com.br",
+      "jobs_email": "jobs@adzuna.com.br"
+    },
+    {
       "id": "83fefceb144795d8",
       "title": "Motion Design Senior Analyst",
       "company": "Accenture",
@@ -966,33 +1384,6 @@
       "company_website": "https://adzuna.in",
       "careers_email": "careers@adzuna.in",
       "jobs_email": "jobs@adzuna.in"
-    },
-    {
-      "id": "21968135313b9c70",
-      "title": "(Junior) Motion & Presentation Designer (m/w/d)",
-      "company": "Schwarz Corporate Solutions",
-      "location": "Deutschland",
-      "country": "Germany",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Job Description Lesen Sie weiter, um sich ein umfassendes Bild von dieser Stelle zu machen und zu erfahren, was für einen erfolgreichen Bewerber erforderlich ist. Deine Aufgaben: Storytelling in Bewegung Konzeption & Design: Du entwickelst visuelle Storylines für strategische Keynotes, Vorstandspräsentationen und Marken-Events Motion Design: Du nutzt After Effects, um komplexe Sachverhalte durch Animationen, Erklärfilme oder dynamische Übergänge verständlich und emotional aufzuladen Brand Excel…",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-12T21:41:33+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.de/land/ad/6001574895?se=ZKkodnP28RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=502A14CDB57465311C6A29C9A7D8DB10D23B64BA",
-      "visa_sponsorship": null,
-      "skills": [
-        "After Effects"
-      ],
-      "experience": "",
-      "company_domain": "adzuna.de",
-      "company_linkedin": "https://www.linkedin.com/company/schwarz-corporate-solutions",
-      "company_twitter": "https://twitter.com/search?q=Schwarz%20Corporate%20Solutions+hiring",
-      "company_website": "https://adzuna.de",
-      "careers_email": "careers@adzuna.de",
-      "jobs_email": "jobs@adzuna.de"
     },
     {
       "id": "7d250406bec48883",
@@ -1020,31 +1411,54 @@
       "jobs_email": "jobs@adzuna.de"
     },
     {
-      "id": "dc16ca04114fac4f",
-      "title": "Remote Creative 3D Motion Designer & Visual Storyteller",
-      "company": "Black Camel Productions",
-      "location": "Cape Town Region",
-      "country": "South Africa",
+      "id": "a7282c4dd1f2c4c7",
+      "title": "Creative Specialist, Graphic Design & Motion",
+      "company": "Equinix",
+      "location": "Canada",
+      "country": "Canada",
       "employment_type": "Full-time",
-      "work_type": "Remote",
-      "description": "Black Camel Agency is seeking a 3D artist and designer who can turn complex cybersecurity and B2B technology briefs into distinctive visual concepts, not just build assets. You will develop visual directions, moodboards, style frames, storyboards and animatics, then create and finish films, explainers and social or demand-generation content. The work blends 3D with live action, motion graphics, stock and AI footage. J-18808-Ljbffr",
+      "work_type": "On-site",
+      "description": "Job Description Job Description Who are we? Equinix is the world’s digital infrastructure company®, shortening the path to connectivity to enable the innovations that enrich our work, life and planet. A place where bold ideas are welcomed, human connection is valued, and everyone has the opportunity to shape their future. A career at Equinix means being at the center of shaping what comes next and amplifying customer value through innovation and impact. You’ll work across teams, influence key d…",
       "salary": "",
       "salary_min": null,
       "salary_max": null,
-      "date_posted": "2026-12-12T15:12:03+00:00",
+      "date_posted": "2026-12-12T17:40:00+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/details/6001212604?utm_medium=api&utm_source=435b7a0e",
+      "apply_url": "https://www.adzuna.ca/details/6001640066?utm_medium=api&utm_source=435b7a0e",
       "visa_sponsorship": null,
-      "skills": [
-        "Motion Graphics"
-      ],
+      "skills": [],
       "experience": "",
-      "company_domain": "adzuna.co.za",
-      "company_linkedin": "https://www.linkedin.com/company/black-camel-productions",
-      "company_twitter": "https://twitter.com/search?q=Black%20Camel%20Productions+hiring",
-      "company_website": "https://adzuna.co.za",
-      "careers_email": "careers@adzuna.co.za",
-      "jobs_email": "jobs@adzuna.co.za"
+      "company_domain": "adzuna.ca",
+      "company_linkedin": "https://www.linkedin.com/company/equinix",
+      "company_twitter": "https://twitter.com/search?q=Equinix+hiring",
+      "company_website": "https://adzuna.ca",
+      "careers_email": "careers@adzuna.ca",
+      "jobs_email": "jobs@adzuna.ca"
+    },
+    {
+      "id": "1aa3b1a933b07567",
+      "title": "Principal Game Animator, Combat & Character Action",
+      "company": "Netease Games",
+      "location": "Singapore",
+      "country": "Singapore",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "NetEase, Inc. is seeking an experienced action designer to create in-game character actions for large-scale games. The role includes analyzing character motion, contributing to action design tasks, and reviewing action assets from outsourcing partners. You will work with the Lead Artist to define the action style and produce templates and specifications, while coordinating across the production pipeline to maintain the game's art quality. J-18808-Ljbffr",
+      "salary": "$1,020 – $1,680",
+      "salary_min": 1020,
+      "salary_max": 1680,
+      "date_posted": "2026-12-12T16:05:04+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.sg/details/6000897047?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.sg",
+      "company_linkedin": "https://www.linkedin.com/company/netease-games",
+      "company_twitter": "https://twitter.com/search?q=Netease%20Games+hiring",
+      "company_website": "https://adzuna.sg",
+      "careers_email": "careers@adzuna.sg",
+      "jobs_email": "jobs@adzuna.sg"
     },
     {
       "id": "c486bf53e9b2f093",
@@ -1072,6 +1486,31 @@
       "company_website": "https://adzuna.co.uk",
       "careers_email": "careers@adzuna.co.uk",
       "jobs_email": "jobs@adzuna.co.uk"
+    },
+    {
+      "id": "31efb8a677d266fb",
+      "title": "Lead Animator",
+      "company": "WorkinGames",
+      "location": "Toronto",
+      "country": "Canada",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Lead AnimatorTriple Dot StudiosPosted: 1 day agoLocation: Toronto, Canada, North AmericaApplyMore on WorkinGames:All jobs at Triple Dot Studios·Animator jobs·Jobs in Canada Description Who are we?Tripledot Studios is one of the largest independent mobile games companies in the world.We are a multi-award-winning organisation, with a global 2,500 strong team across 12 studios.Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions ar…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-12T12:29:19+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.ca/details/6001496005?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.ca",
+      "company_linkedin": "https://www.linkedin.com/company/workingames",
+      "company_twitter": "https://twitter.com/search?q=WorkinGames+hiring",
+      "company_website": "https://adzuna.ca",
+      "careers_email": "careers@adzuna.ca",
+      "jobs_email": "jobs@adzuna.ca"
     },
     {
       "id": "6c82baf5d5141edf",
@@ -1181,31 +1620,6 @@
       "jobs_email": "jobs@adzuna.it"
     },
     {
-      "id": "d90f9bdab35a5b2d",
-      "title": "Motion Designer H/F",
-      "company": "Celad",
-      "location": "Obernai",
-      "country": "France",
-      "employment_type": "Full-time",
-      "work_type": "Remote",
-      "description": "A LIRE ATTENTIVEMENT AVANT DE POSTULER Full remote - Rythme : 4 jours par semaine - Expérience de 4 ans minimum Vous souhaitez concevoir des animations qui améliorent concrètement l'expérience des utilisateurs sur des applications mobiles, des sites web et des logiciels ? Vous aimez autant travailler la qualité visuelle d'une animation que réfléchir à son intégration dans une interface ? Cette opportunité est faite pour vous ! Dans le cadre de notre développement, nous recherchons un(e) Motion …",
-      "salary": "$350 – $375",
-      "salary_min": 350,
-      "salary_max": 375,
-      "date_posted": "2026-12-12T04:37:02+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.fr/details/6000510525?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.fr",
-      "company_linkedin": "https://www.linkedin.com/company/celad",
-      "company_twitter": "https://twitter.com/search?q=Celad+hiring",
-      "company_website": "https://adzuna.fr",
-      "careers_email": "careers@adzuna.fr",
-      "jobs_email": "jobs@adzuna.fr"
-    },
-    {
       "id": "ceae4ae2944c5ce6",
       "title": "Estágio - Motion Design - Recrutamento Aberto",
       "company": "Unknown",
@@ -1260,7 +1674,35 @@
       "jobs_email": "jobs@adzuna.com.br"
     },
     {
-      "id": "2ff89b32d2875a6f",
+      "id": "6252e95218849a6e",
+      "title": "ESTÁGIO DE MOTION DESIGN - Recrutamento Aberto",
+      "company": "Unknown",
+      "location": "Porto Alegre",
+      "country": "Brazil",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "ATRIBUIÇÕES: - Criação de vinhetas com animações; - Logos - Edições de vídeos e animações de vídeos para as redes sociais da Rede Pampa e para as redes sociais de todos os veículos que integram a Rede Pampa. - Layouts diversos e cards para as redes sociais da Rede Pampa e para as redes sociais de todos os veículos que integram a Rede Pampa. REQUISITOS: Necessário domínio: - Premiere - After Effects - Photoshop JORNADA: De segunda a sexta - das 15h às 21h BENEFÍCIOS: Remuneração VT plano de sa…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-12T04:09:46+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.com.br/details/6000779699?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [
+        "After Effects",
+        "Photoshop"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.com.br",
+      "company_linkedin": "https://www.linkedin.com/company/unknown",
+      "company_twitter": "https://twitter.com/search?q=Unknown+hiring",
+      "company_website": "https://adzuna.com.br",
+      "careers_email": "careers@adzuna.com.br",
+      "jobs_email": "jobs@adzuna.com.br"
+    },
+    {
+      "id": "19d01e25a529373a",
       "title": "Motion Designer",
       "company": "Fidelity Services Group",
       "location": "South Africa",
@@ -1273,7 +1715,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T01:05:36+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000354374?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=9C06F65280D55F72CD7C129BAF33C8752AD54952",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000354374?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=9C06F65280D55F72CD7C129BAF33C8752AD54952",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -1287,7 +1729,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "1b926890671d4063",
+      "id": "8e4efef6c1d151de",
       "title": "Motion designers",
       "company": "South Assistants",
       "location": "South Africa",
@@ -1300,7 +1742,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:59:54+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000351276?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=5533219E378A63B96D316C30B43707D2AE1EA072",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000351276?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=5533219E378A63B96D316C30B43707D2AE1EA072",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -1312,7 +1754,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "f45c3cd1194c4122",
+      "id": "156ecf979e06705c",
       "title": "Motion Designer: Explainers, Logo Animations & Motion",
       "company": "South Assistants",
       "location": "South Africa",
@@ -1325,7 +1767,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:59:46+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000350413?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=3FA6C39AB1CA051467E13ECB89FDCCD95CFD9034",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000350413?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=3FA6C39AB1CA051467E13ECB89FDCCD95CFD9034",
       "visa_sponsorship": null,
       "skills": [
         "After Effects"
@@ -1339,7 +1781,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "2cc59928c4cc02df",
+      "id": "c635e4fd9705fd4a",
       "title": "Motion Graphics Designer",
       "company": "Placements24",
       "location": "South Africa",
@@ -1352,7 +1794,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:59:40+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000349696?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=3C75171848AC81145E8DA94F42AAFE674B482ABF",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000349696?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=3C75171848AC81145E8DA94F42AAFE674B482ABF",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -1366,7 +1808,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "8a65cebd932bac6e",
+      "id": "e46b06d4012a5f95",
       "title": "Remote Motion Graphics Designer — Create Visual Stories",
       "company": "Placements24",
       "location": "South Africa",
@@ -1379,7 +1821,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:59:37+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000349437?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=E7447E08D29FC26CCF88DF6FCB10C3C677204C52",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000349437?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=E7447E08D29FC26CCF88DF6FCB10C3C677204C52",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -1395,63 +1837,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "27f02a0b956f74c0",
-      "title": "Remote Lead Motion Designer — Master Visual Storytelling",
-      "company": "Placements24",
-      "location": "Johannesburg",
-      "country": "South Africa",
-      "employment_type": "Full-time",
-      "work_type": "Remote",
-      "description": "Placements24 is seeking a Lead Motion Graphics Designer for a fully remote role based in South Africa. You will lead motion graphics, animations, and visual effects across campaigns, explainers, social content, and interactive media. You will mentor junior designers, collaborate with directors and clients, and stay ahead of industry trends while delivering high-quality, on-brand visuals. Strong proficiency in After Effects, Cinema 4D, and the Adobe suite is required. J-18808-Ljbffr",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-12T00:58:37+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000343858?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=6CBA459688093A1631BB950B5ABD59795D899973",
-      "visa_sponsorship": null,
-      "skills": [
-        "After Effects",
-        "Cinema 4D",
-        "Motion Graphics"
-      ],
-      "experience": "",
-      "company_domain": "adzuna.co.za",
-      "company_linkedin": "https://www.linkedin.com/company/placements24",
-      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
-      "company_website": "https://adzuna.co.za",
-      "careers_email": "careers@adzuna.co.za",
-      "jobs_email": "jobs@adzuna.co.za"
-    },
-    {
-      "id": "2fe821f7779f8c52",
-      "title": "Lead Motion Graphics Designer - Remote",
-      "company": "Placements24",
-      "location": "Pretoria",
-      "country": "South Africa",
-      "employment_type": "Full-time",
-      "work_type": "Remote",
-      "description": "About the Role Our client, a premier digital content creation studio, is looking for a highly skilled and imaginative Lead Motion Graphics Designer. This role is entirely remote, allowing you to contribute your creative genius from anywhere in South Africa . You will spearhead the creation of captivating motion graphics, animations, and visual effects for a variety of media, including marketing campaigns, explainer videos, social media content, and interactive experiences. We seek a visionary a…",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-12T00:58:33+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000343614?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=5B1E47BBE9FA4E0EBAC840AA6EB3A41843C30DA9",
-      "visa_sponsorship": null,
-      "skills": [
-        "Motion Graphics"
-      ],
-      "experience": "",
-      "company_domain": "adzuna.co.za",
-      "company_linkedin": "https://www.linkedin.com/company/placements24",
-      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
-      "company_website": "https://adzuna.co.za",
-      "careers_email": "careers@adzuna.co.za",
-      "jobs_email": "jobs@adzuna.co.za"
-    },
-    {
-      "id": "43be8452c2d310c7",
+      "id": "f062118e0a8163e8",
       "title": "Senior Technical Animator - Motion Capture Specialist",
       "company": "Placements24",
       "location": "South Africa",
@@ -1464,7 +1850,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:58:08+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000341681?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=4481B9A30B87B73D9201EF08988F151F40801D41",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000341681?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=4481B9A30B87B73D9201EF08988F151F40801D41",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -1476,7 +1862,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "e50673d980dbd510",
+      "id": "b5c165eeb3e8a299",
       "title": "Lead Creative (Motion Design)",
       "company": "Jobgether",
       "location": "South Africa",
@@ -1489,7 +1875,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:57:00+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000335759?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=5077CEADB14A25EEC1D8CE3DD1DA47E8152F8F92",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000335759?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=5077CEADB14A25EEC1D8CE3DD1DA47E8152F8F92",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -1501,7 +1887,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "7823e1ebc74be32e",
+      "id": "92edb37dc14c819c",
       "title": "Remote Hero Shooter UI Motion & Spine Animator",
       "company": "Jobgether",
       "location": "South Africa",
@@ -1514,7 +1900,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:55:40+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000327410?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=1F643F2703DFBF901645052D48129BA59E4847A7",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000327410?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=1F643F2703DFBF901645052D48129BA59E4847A7",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -1526,7 +1912,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "381c0cf9ef20edc0",
+      "id": "2a4783cba5471097",
       "title": "Remote Senior Video Editor & Motion Graphics Pro",
       "company": "Overseas ",
       "location": "South Africa",
@@ -1539,7 +1925,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:55:23+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000325518?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=DFE9ECC7CD9CEB07E77109F1C3AD66608D4FB680",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000325518?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=DFE9ECC7CD9CEB07E77109F1C3AD66608D4FB680",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics",
@@ -1554,7 +1940,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "a3584284549d21eb",
+      "id": "c27c48535daab661",
       "title": "Senior Animator - Game Development",
       "company": "Placements24",
       "location": "South Africa",
@@ -1567,7 +1953,7 @@
       "salary_max": null,
       "date_posted": "2026-12-12T00:55:05+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/6000323607?se=KtNGhnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=078C83D7B9F6835ACD3D57C876957FDCAA12D667",
+      "apply_url": "https://www.adzuna.co.za/land/ad/6000323607?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=078C83D7B9F6835ACD3D57C876957FDCAA12D667",
       "visa_sponsorship": null,
       "skills": [
         "Character Animation"
@@ -1579,31 +1965,6 @@
       "company_website": "https://adzuna.co.za",
       "careers_email": "careers@adzuna.co.za",
       "jobs_email": "jobs@adzuna.co.za"
-    },
-    {
-      "id": "77b529bdc1f87166",
-      "title": "Motion Designer",
-      "company": "NIO",
-      "location": "Maceió",
-      "country": "Brazil",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Na NIO, acreditamos que a tecnologia conecta pessoas e transforma o futuro. Somos uma empresa inovadora e focada em excelência, operando com uma cultura dinâmica e colaborativa. Nosso time trabalha com autonomia, paixão e compromisso, sempre em busca dos melhores resultados. Buscamos uma pessoa para atuar como Motion Designer Pleno em nosso hub criativo de Growth, apoiando a produção e evolução de conteúdos audiovisuais voltados para aquisição, retenção e conversão de clientes. Esta posição ter…",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-11T22:15:29+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com.br/details/6000430433?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.com.br",
-      "company_linkedin": "https://www.linkedin.com/company/nio",
-      "company_twitter": "https://twitter.com/search?q=NIO+hiring",
-      "company_website": "https://adzuna.com.br",
-      "careers_email": "careers@adzuna.com.br",
-      "jobs_email": "jobs@adzuna.com.br"
     },
     {
       "id": "d660942d09da6a64",
@@ -1812,31 +2173,6 @@
       "jobs_email": "jobs@adzuna.ca"
     },
     {
-      "id": "112721f11bcf6687",
-      "title": "Senior AI Motion Designer, Silvie",
-      "company": "Pontosense",
-      "location": "Kitchener",
-      "country": "Canada",
-      "employment_type": "Full-time",
-      "work_type": "Hybrid",
-      "description": "Job Description Job Description Creative | Toronto or Waterloo, hybrid | Reports to the CEO Compensation: $85,000 to $115,000 CAD base salary, plus the opportunity for equity We're building the Nike of senior care. We need the person who makes people feel it. Every family hits the moment. The call that Mom fell. The worry that Dad is alone. Silvie is how families stop worrying: a small radar sensor that notices a fall, a change in breathing, or a quiet day that isn't normal. No cameras. Nothing…",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-11T11:42:53+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.ca/details/5999900936?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.ca",
-      "company_linkedin": "https://www.linkedin.com/company/pontosense",
-      "company_twitter": "https://twitter.com/search?q=Pontosense+hiring",
-      "company_website": "https://adzuna.ca",
-      "careers_email": "careers@adzuna.ca",
-      "jobs_email": "jobs@adzuna.ca"
-    },
-    {
       "id": "479c427b20ca7fb6",
       "title": "Video editor and Motion designer | Jungle PS21Barna",
       "company": "Jungle 21",
@@ -1887,7 +2223,7 @@
       "jobs_email": "jobs@adzuna.com.mx"
     },
     {
-      "id": "fd5c4fcd60e9dffc",
+      "id": "7040ebae6899a7d0",
       "title": "Motion Designer (m/w/d) - Freelancer auf Projektbasis vor Ort",
       "company": "MIO Film GmbH",
       "location": "Deutschland",
@@ -1900,7 +2236,7 @@
       "salary_max": null,
       "date_posted": "2026-12-11T08:40:56+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.de/land/ad/5999203130?se=ZKkodnP28RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=81BB49DD8D2744CB81B27B4BFD2DA8FCE6B24C7A",
+      "apply_url": "https://www.adzuna.de/land/ad/5999203130?se=1hmdQTf38RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=81BB49DD8D2744CB81B27B4BFD2DA8FCE6B24C7A",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -1962,7 +2298,7 @@
       "jobs_email": "jobs@adzuna.co.uk"
     },
     {
-      "id": "ba13b3ba41b05f90",
+      "id": "38d9ed09d6e958d7",
       "title": "Animator",
       "company": "Placements24",
       "location": "Johannesburg",
@@ -1975,7 +2311,7 @@
       "salary_max": null,
       "date_posted": "2026-12-11T01:01:49+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5998621991?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=B1C435B766BE82CD6A3C2A0ECAA825E7FFC9E9CC",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5998621991?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=B1C435B766BE82CD6A3C2A0ECAA825E7FFC9E9CC",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -1987,7 +2323,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "1fc5000d2b51e4f5",
+      "id": "8e4fac844a9adf0a",
       "title": "Dynamic Game Animator: Real-Time Motion & Mocap",
       "company": "Placements24",
       "location": "Johannesburg",
@@ -2000,7 +2336,7 @@
       "salary_max": null,
       "date_posted": "2026-12-11T01:01:36+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5998620900?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=939F601838F0347085E03DCEF7C875B33CDE159F",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5998620900?se=mmBZXDf38RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=939F601838F0347085E03DCEF7C875B33CDE159F",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -2012,7 +2348,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "c66aeefebae83124",
+      "id": "327d1b08b81d46ee",
       "title": "Brand Motion Designer, Campaigns & Digital Storytelling",
       "company": "Fidelity Services Group",
       "location": "South Africa",
@@ -2025,7 +2361,7 @@
       "salary_max": null,
       "date_posted": "2026-12-11T00:59:34+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5998609857?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=BA411B2900B5BE1A05C3CDFB17D8F8C0393A3FE3",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5998609857?se=bpDcXDf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=BA411B2900B5BE1A05C3CDFB17D8F8C0393A3FE3",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -2039,7 +2375,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "e62a27833fdb951c",
+      "id": "28e68a7f7c049ff1",
       "title": "Brand Motion Designer | Campaigns, Social & Animation",
       "company": "Fidelity Services Group",
       "location": "South Africa",
@@ -2052,7 +2388,7 @@
       "salary_max": null,
       "date_posted": "2026-12-11T00:58:43+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5998606689?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=CF11D713CD3730ABF3283A3BD423CE0644ECF360",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5998606689?se=bpDcXDf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=CF11D713CD3730ABF3283A3BD423CE0644ECF360",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -2255,29 +2591,58 @@
       "jobs_email": "jobs@adzuna.fr"
     },
     {
-      "id": "6ddf27ce647d7032",
-      "title": "Senior Motion Designer",
-      "company": "Interbrand",
-      "location": "São Paulo",
-      "country": "Brazil",
-      "employment_type": "Full-time",
+      "id": "e9a8b6091f2f0b16",
+      "title": "Freelance Motion Designer – Uitleganimaties & Infographics",
+      "company": "Animation Agency",
+      "location": "Nederland",
+      "country": "Netherlands",
+      "employment_type": "Freelance / Contract",
       "work_type": "On-site",
-      "description": "About Interbrand Interbrand understands what it takes today to build the world's most iconic brands. To support our clients in an ever more complex and fascinating world, we have renewed our commitment to both common global standards and greater empowerment, experimentation and entrepreneurialism. Interbrand is its people. We are a global team of highly diverse thinkers, makers and collaborators. We are proud of our heritage and often regarded as the university of branding. Over the past four d…",
+      "description": "pAnimation Agency zoekt een zelfstandige motion designer die uitleganimaties en product- en procesanimaties maakt. Je werkt per project als freelancer en brengt complexe onderwerpen helder in beeld met 2D-animaties. /ppJe hebt een sterke showreel en dagelijks ervaring met After Effects. Je beheerst timing, ritme en visuele storytelling, en kunt leveren met professioneel communicatie en oplevering. J-18808-Ljbffr /p",
       "salary": "",
       "salary_min": null,
       "salary_max": null,
-      "date_posted": "2026-12-10T09:52:25+00:00",
+      "date_posted": "2026-12-10T12:18:46+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.com.br/details/5997829740?utm_medium=api&utm_source=435b7a0e",
+      "apply_url": "https://www.adzuna.nl/land/ad/5997539491?se=MAW-STf38RG8h5PdjmeZVQ&utm_medium=api&utm_source=435b7a0e&v=A6168B63FFC22619DD04A3A7ABD44E1D3BA23F38",
       "visa_sponsorship": null,
-      "skills": [],
+      "skills": [
+        "After Effects"
+      ],
       "experience": "",
-      "company_domain": "adzuna.com.br",
-      "company_linkedin": "https://www.linkedin.com/company/interbrand",
-      "company_twitter": "https://twitter.com/search?q=Interbrand+hiring",
-      "company_website": "https://adzuna.com.br",
-      "careers_email": "careers@adzuna.com.br",
-      "jobs_email": "jobs@adzuna.com.br"
+      "company_domain": "adzuna.nl",
+      "company_linkedin": "https://www.linkedin.com/company/animation-agency",
+      "company_twitter": "https://twitter.com/search?q=Animation%20Agency+hiring",
+      "company_website": "https://adzuna.nl",
+      "careers_email": "careers@adzuna.nl",
+      "jobs_email": "jobs@adzuna.nl"
+    },
+    {
+      "id": "4ee69643dcd27e6e",
+      "title": "Freelance Motion Designer",
+      "company": "Animation Agency",
+      "location": "Nederland",
+      "country": "Netherlands",
+      "employment_type": "Freelance / Contract",
+      "work_type": "On-site",
+      "description": "pBen je een zelfstandige motion designer die begrijpt waarom iets beweegt? En maak je van een ingewikkeld onderwerp een heldere animatie? Animation Agency werkt per project met freelance motion designers aan uitleganimaties, product- en procesanimaties en geanimeerde infographics. /p h3Dit ga je doen /h3 ul li2D-animaties maken in After Effects op basis van script en storyboard /li liAangeleverde illustraties animeren en tot leven brengen /li liProduct- en procesanimaties uitwerken /li liGeanim…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-10T11:53:16+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.nl/land/ad/5997437351?se=MAW-STf38RG8h5PdjmeZVQ&utm_medium=api&utm_source=435b7a0e&v=0825AEFC3FBD2A0F9F72F860D33C374E438D77D8",
+      "visa_sponsorship": null,
+      "skills": [
+        "After Effects"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.nl",
+      "company_linkedin": "https://www.linkedin.com/company/animation-agency",
+      "company_twitter": "https://twitter.com/search?q=Animation%20Agency+hiring",
+      "company_website": "https://adzuna.nl",
+      "careers_email": "careers@adzuna.nl",
+      "jobs_email": "jobs@adzuna.nl"
     },
     {
       "id": "b802ed3fb2e63c43",
@@ -2330,7 +2695,7 @@
       "jobs_email": "jobs@adzuna.es"
     },
     {
-      "id": "718ffa111fb3a281",
+      "id": "97a995e1b7be0e98",
       "title": "Remote Lead Motion Graphics Designer & Animator",
       "company": "Placements24",
       "location": "South Africa",
@@ -2343,7 +2708,7 @@
       "salary_max": null,
       "date_posted": "2026-12-10T01:08:30+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5996641897?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=3C8D5AFF92E732E171344F2DFE6F4DC0DA6FEE81",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5996641897?se=bpDcXDf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=3C8D5AFF92E732E171344F2DFE6F4DC0DA6FEE81",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -2357,34 +2722,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "b4890da9f0b9d2f0",
-      "title": "Remote Senior Motion & Multimedia Designer",
-      "company": "Bionic Talent",
-      "location": "Polokwane",
-      "country": "South Africa",
-      "employment_type": "Internship",
-      "work_type": "Remote",
-      "description": "Bionic Talent is seeking a Senior Media Designer for a US-based digital marketing agency serving healthcare, medical, and dental equipment manufacturers. You will develop concepts and polished assets across social media, websites, advertising, presentations, and video, working with clients and internal teams from brief through delivery. Applicants should bring 8–10 years of relevant experience, a strong portfolio, advanced Adobe Creative Cloud and Figma skills, and hands-on ClickUp experience. …",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-10T01:00:49+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5996629722?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=2570F8FCDA41E037AF2719A05563BD47D563AA2A",
-      "visa_sponsorship": null,
-      "skills": [
-        "Figma"
-      ],
-      "experience": "",
-      "company_domain": "adzuna.co.za",
-      "company_linkedin": "https://www.linkedin.com/company/bionic-talent",
-      "company_twitter": "https://twitter.com/search?q=Bionic%20Talent+hiring",
-      "company_website": "https://adzuna.co.za",
-      "careers_email": "careers@adzuna.co.za",
-      "jobs_email": "jobs@adzuna.co.za"
-    },
-    {
-      "id": "a092b6d0c1975997",
+      "id": "56e800d240bbc5d8",
       "title": "Motion Graphic Designer - On site in JHB",
       "company": "Supportwave",
       "location": "Johannesburg",
@@ -2397,7 +2735,7 @@
       "salary_max": null,
       "date_posted": "2026-12-10T01:00:36+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5996628728?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=EA338F05E215FB310B6F99B1C456D19702D0D018",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5996628728?se=bpDcXDf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=EA338F05E215FB310B6F99B1C456D19702D0D018",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -2414,7 +2752,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "5b089a8d3922a00c",
+      "id": "836b7da12547f7ec",
       "title": "Motion Designer, 2D Animation & Generative AI",
       "company": "Supportwave",
       "location": "Johannesburg",
@@ -2427,7 +2765,7 @@
       "salary_max": null,
       "date_posted": "2026-12-10T00:59:57+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5996625432?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=F73C8F98698E760115C250E4EDE4664B85DDAA7E",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5996625432?se=bpDcXDf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=F73C8F98698E760115C250E4EDE4664B85DDAA7E",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -2444,7 +2782,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "0b143ac067f5508e",
+      "id": "1a603848e85705e9",
       "title": "Senior Broadcast Graphics Designer & Motion Graphics Artist",
       "company": "Placements24",
       "location": "South Africa",
@@ -2457,7 +2795,7 @@
       "salary_max": null,
       "date_posted": "2026-12-10T00:59:55+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5996625304?se=diy_hnP28RGj6o5JssM-ew&utm_medium=api&utm_source=435b7a0e&v=695131BC8EA9F05D4F5319DAE8BBAD4BC19A2BB1",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5996625304?se=bpDcXDf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=695131BC8EA9F05D4F5319DAE8BBAD4BC19A2BB1",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -2471,7 +2809,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "243b414a4de920a3",
+      "id": "1c1beb367f0662d3",
       "title": "Senior Live Broadcast Motion Graphics Designer",
       "company": "Placements24",
       "location": "South Africa",
@@ -2484,7 +2822,7 @@
       "salary_max": null,
       "date_posted": "2026-12-10T00:57:36+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5996613562?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=AB0830BDE1821753BB280C80A9A650B6F5F4878B",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5996613562?se=bpDcXDf38RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=AB0830BDE1821753BB280C80A9A650B6F5F4878B",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -2856,7 +3194,7 @@
       "jobs_email": "jobs@adzuna.com.au"
     },
     {
-      "id": "68aa5ee6fd2d9abb",
+      "id": "574c885cba992219",
       "title": "Motion Design Storyteller | Animation & Digital Media",
       "company": "Placements24",
       "location": "South Africa",
@@ -2869,7 +3207,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T01:00:31+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993798792?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=0C4F06392E7F42000613627141CAA7DE7FECD4C4",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993798792?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=0C4F06392E7F42000613627141CAA7DE7FECD4C4",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -2883,7 +3221,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "d5cd5d190840017e",
+      "id": "1c68007abad55f3a",
       "title": "Hybrid Digital Creative Designer | Motion & Brand",
       "company": "Placements24",
       "location": "Klerksdorp",
@@ -2896,7 +3234,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T01:00:09+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993796736?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=1E5E40352CEA09304CB173276AE09F1B89AF8A5B",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993796736?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=1E5E40352CEA09304CB173276AE09F1B89AF8A5B",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -2908,7 +3246,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "2bbbcdff07a45510",
+      "id": "006c5d9f01f7420b",
       "title": "Remote Multimedia Storytelling & Motion Designer",
       "company": "Placements24",
       "location": "Soweto",
@@ -2921,7 +3259,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T01:00:03+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993796251?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=6B3D67D545116085FFE815CBEF828D18CA0A2353",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993796251?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=6B3D67D545116085FFE815CBEF828D18CA0A2353",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -2933,7 +3271,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "f910c925b7dd1898",
+      "id": "9c7b28ecc32bbebe",
       "title": "Motion Graphics Designer - Remote",
       "company": "Placements24",
       "location": "South Africa",
@@ -2946,7 +3284,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:58:28+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993787437?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=E0BE414A0CB281BCEEFA2F3DEE894F0450B1B175",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993787437?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=E0BE414A0CB281BCEEFA2F3DEE894F0450B1B175",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -2960,7 +3298,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "be02bbd97b1edecc",
+      "id": "5cbbc322e6f85661",
       "title": "Remote Motion Designer | Flexible Hours, Creative Projects",
       "company": "Placements24",
       "location": "South Africa",
@@ -2973,7 +3311,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:58:04+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993785249?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=2C1FF7D0144D7FD2B8EB0CE69DA252B72EDF0F51",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993785249?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=2C1FF7D0144D7FD2B8EB0CE69DA252B72EDF0F51",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -2987,7 +3325,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "a25a84a1e2a0007b",
+      "id": "d3ca638e301c92a1",
       "title": "2D Motion Graphics Artist | Bring Stories to Life",
       "company": "Placements24",
       "location": "Stellenbosch",
@@ -3000,7 +3338,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:57:32+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993782308?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=77356A8B12BCBAEE765014011CC38659995FE8CE",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993782308?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=77356A8B12BCBAEE765014011CC38659995FE8CE",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3014,7 +3352,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "8771a5ddc87f0af7",
+      "id": "07bca4b440007495",
       "title": "Remote Creative Lead, Motion Graphics & Animation",
       "company": "Placements24",
       "location": "Polokwane",
@@ -3027,7 +3365,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:56:57+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993779275?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=58C3C3FD97A19FC94769B2380D07A3E4190F7C49",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993779275?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=58C3C3FD97A19FC94769B2380D07A3E4190F7C49",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3041,7 +3379,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "58ed9c5360cde7af",
+      "id": "31059099192f3561",
       "title": "Hybrid Studio Designer & Animator: Motion & Visuals",
       "company": "Edelman",
       "location": "Johannesburg",
@@ -3054,7 +3392,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:56:52+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993778804?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=91D7FBDAFB0A4A611F3EDC9CB9DEB7B41F91EE6C",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993778804?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=91D7FBDAFB0A4A611F3EDC9CB9DEB7B41F91EE6C",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -3066,7 +3404,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "6a398d8889f3b1f1",
+      "id": "268132cac24ba046",
       "title": "Midweight Studio Hybrid Designer & Animator",
       "company": "Edelman",
       "location": "Johannesburg",
@@ -3079,7 +3417,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:56:19+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993775884?se=UP9Sh3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=64002EB1E763543192A0D5979E0FBA2F74251EFE",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993775884?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=64002EB1E763543192A0D5979E0FBA2F74251EFE",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -3091,7 +3429,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "05ff3129c2c28d6f",
+      "id": "0064c6ad3328e767",
       "title": "Video Editor - Motion Graphics",
       "company": "Placements24",
       "location": "Benoni",
@@ -3104,7 +3442,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:55:09+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993769629?se=6FHBiHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=7192EA8783BFA0EE57D18489ADAF564F30E0D45D",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993769629?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=7192EA8783BFA0EE57D18489ADAF564F30E0D45D",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3118,7 +3456,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "5a16fa5270ce4a3b",
+      "id": "834c8a437819e5b2",
       "title": "Lead Motion Graphics Designer",
       "company": "Placements24",
       "location": "South Africa",
@@ -3131,7 +3469,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:55:02+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993768979?se=6FHBiHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=7C2B974DF035B24881FAC67710DB6A0029821F83",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993768979?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=7C2B974DF035B24881FAC67710DB6A0029821F83",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3145,7 +3483,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "5bcb2911aac6c88d",
+      "id": "5105e21058ff62ae",
       "title": "Remote Motion Design Lead & Visual Storytelling Mentor",
       "company": "Placements24",
       "location": "South Africa",
@@ -3158,7 +3496,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:52:57+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993757092?se=6FHBiHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=C02CC796C6A1E3479CF8BEC63652180E91543530",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993757092?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=C02CC796C6A1E3479CF8BEC63652180E91543530",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3172,7 +3510,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "32f619d7aa4fbc6b",
+      "id": "48e32519b6547e4a",
       "title": "Video Editor & Motion Graphics Artist",
       "company": "Placements24",
       "location": "South Africa",
@@ -3185,7 +3523,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:51:52+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993750772?se=6FHBiHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=4D76A7032B4CDFA7A6E03941275645DDD6CE82EC",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993750772?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=4D76A7032B4CDFA7A6E03941275645DDD6CE82EC",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3199,7 +3537,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "859a04d1ee49e6f8",
+      "id": "e34a2331992f4bde",
       "title": "Animation Artist - 2D Motion Graphics",
       "company": "Placements24",
       "location": "Stellenbosch",
@@ -3212,7 +3550,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:50:48+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993744666?se=6FHBiHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=5F32DE6D942A97649681CC2078D6BB625213443A",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993744666?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=5F32DE6D942A97649681CC2078D6BB625213443A",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3226,7 +3564,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "e9396be42092778a",
+      "id": "cb94af36a1d0cf68",
       "title": "Remote Motion Designer, Animation & Visual Storytelling",
       "company": "Placements24",
       "location": "Klerksdorp",
@@ -3239,7 +3577,7 @@
       "salary_max": null,
       "date_posted": "2026-12-08T00:50:45+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5993744387?se=6FHBiHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=5078181D54C8E65E4DCF9CE424F984CB5E2D6C71",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5993744387?se=ggl3XTf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=5078181D54C8E65E4DCF9CE424F984CB5E2D6C71",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -3305,6 +3643,31 @@
       "company_website": "https://adzuna.de",
       "careers_email": "careers@adzuna.de",
       "jobs_email": "jobs@adzuna.de"
+    },
+    {
+      "id": "acac9455ac28c021",
+      "title": "Social & Motion Brand Designer",
+      "company": "Jobgether",
+      "location": "España",
+      "country": "Spain",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Social & Motion Brand Designer based in Spain. As a Social & Motion Brand Designer, you will shape and elevate the digital brand presence of a leading global technology business through engaging visual storytelling, motion design, and social-first creative content. You will transform creative concepts, cultural trends, and real-time moments into impactful visuals t…",
+      "salary": "$35,000 – $55,000",
+      "salary_min": 35000,
+      "salary_max": 55000,
+      "date_posted": "2026-12-07T13:23:00+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.es/details/5993326669?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.es",
+      "company_linkedin": "https://www.linkedin.com/company/jobgether",
+      "company_twitter": "https://twitter.com/search?q=Jobgether+hiring",
+      "company_website": "https://adzuna.es",
+      "careers_email": "careers@adzuna.es",
+      "jobs_email": "jobs@adzuna.es"
     },
     {
       "id": "2bd2e1ca2de0f546",
@@ -3440,31 +3803,6 @@
       "jobs_email": "jobs@adzuna.pl"
     },
     {
-      "id": "76595d0d8184bce7",
-      "title": "Social & Motion Brand Designer",
-      "company": "Jobgether",
-      "location": "Deutschland",
-      "country": "Germany",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Social & Motion Brand Designer based in Germany. As a Social & Motion Brand Designer, you will shape and elevate the digital brand presence of a leading global technology business through engaging visual storytelling, motion design, and social-first creative content. You will transform creative concepts, cultural trends, and real-time moments into impactful visuals…",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-06T18:12:37+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.de/details/5992575785?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.de",
-      "company_linkedin": "https://www.linkedin.com/company/jobgether",
-      "company_twitter": "https://twitter.com/search?q=Jobgether+hiring",
-      "company_website": "https://adzuna.de",
-      "careers_email": "careers@adzuna.de",
-      "jobs_email": "jobs@adzuna.de"
-    },
-    {
       "id": "50fdc7a5ccbb77bd",
       "title": "Motion Designer",
       "company": "Salt Xc",
@@ -3523,6 +3861,31 @@
       "jobs_email": "jobs@adzuna.co.uk"
     },
     {
+      "id": "5a28860c18017e62",
+      "title": "Designer / Motion Designer",
+      "company": "Centro Odontologico Eydental",
+      "location": "Campina Grande",
+      "country": "Brazil",
+      "employment_type": "Internship",
+      "work_type": "On-site",
+      "description": "Concentrar na agência interna a criação visual, a animação e parte da edição das campanhas do Grupo Eydental. Entregar peças prontas para veiculação, da arte estática ao vídeo animado, preservando a identidade de cada marca e atendendo às especificações de canais digitais, mídia offline e comunicação nas clínicas. 1. Criar o conceito visual das campanhas. Interpretar o briefing e trabalhar com Redação para transformar mensagem e conceito em direção visual. Apresentar uma peça-mãe que demonstre …",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-12-06T14:29:42+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.com.br/details/5992594659?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.com.br",
+      "company_linkedin": "https://www.linkedin.com/company/centro-odontologico-eydental",
+      "company_twitter": "https://twitter.com/search?q=Centro%20Odontologico%20Eydental+hiring",
+      "company_website": "https://adzuna.com.br",
+      "careers_email": "careers@adzuna.com.br",
+      "jobs_email": "jobs@adzuna.com.br"
+    },
+    {
       "id": "838b9659e860c42a",
       "title": "Senior Motion Designer, Campaigns",
       "company": "Ramp",
@@ -3573,7 +3936,7 @@
       "jobs_email": "jobs@adzuna.com.au"
     },
     {
-      "id": "4ebf6b85b2412d5d",
+      "id": "c51295dbd5c6ff9c",
       "title": "Motion Designer — Bring Stories to Life",
       "company": "Placements24",
       "location": "South Africa",
@@ -3586,7 +3949,7 @@
       "salary_max": null,
       "date_posted": "2026-12-06T01:04:37+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5991625003?se=6FHBiHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=B9C3EAF1FC880A5A51E0F9164349BA71E44F3B9D",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5991625003?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=B9C3EAF1FC880A5A51E0F9164349BA71E44F3B9D",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3600,7 +3963,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "ccb146781b991a0b",
+      "id": "6af480e8ef35229a",
       "title": "Junior Motion & AI Content Designer",
       "company": "Schlemmer and Associates",
       "location": "South Africa",
@@ -3613,7 +3976,7 @@
       "salary_max": null,
       "date_posted": "2026-12-06T01:03:17+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5991619213?se=6FHBiHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=9F548A80B1B1CA422AF64D2A2BCD02DF468F1864",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5991619213?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=9F548A80B1B1CA422AF64D2A2BCD02DF468F1864",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3627,7 +3990,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "e817c13231f17bdb",
+      "id": "f230474866f836d7",
       "title": "Senior Broadcast Graphics & Motion Designer — Brand & Promos",
       "company": "Placements24",
       "location": "South Africa",
@@ -3640,7 +4003,7 @@
       "salary_max": null,
       "date_posted": "2026-12-06T00:52:10+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5991565720?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=ADECABF6047E65903FCA8663873BF30194EB84DC",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5991565720?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=ADECABF6047E65903FCA8663873BF30194EB84DC",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -3654,7 +4017,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "97e9b20665d4b6bc",
+      "id": "fd1f491948ea7929",
       "title": "Motion Designer – Social Media",
       "company": "Plan.Net CreativeNest South Africa",
       "location": "South Africa",
@@ -3667,7 +4030,7 @@
       "salary_max": null,
       "date_posted": "2026-12-06T00:48:36+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5991546582?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=6CAB3BA5B8EA13B4F1B137AF390751FDFC26D3C2",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5991546582?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=6CAB3BA5B8EA13B4F1B137AF390751FDFC26D3C2",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -3904,34 +4267,7 @@
       "jobs_email": "jobs@adzuna.ca"
     },
     {
-      "id": "287d6b5a3c9bfe3f",
-      "title": "Remote Motion Graphics Artist (Motion Designer)",
-      "company": "Placements24",
-      "location": "South Africa",
-      "country": "South Africa",
-      "employment_type": "Full-time",
-      "work_type": "Remote",
-      "description": "About the Role Our client, a dynamic creative agency known for its innovative digital content, is seeking a talented Remote Motion Graphics Artist. This role is fully remote, offering the flexibility to work from anywhere. You will be responsible for creating engaging and visually compelling motion graphics for a variety of platforms, including advertising, social media, explainer videos, and corporate communications. We are looking for a creative individual with a strong aesthetic sense, excel…",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-05T00:49:21+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5990039248?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=7C197FA3D60B6253A0C7D60E64B974135D49604F",
-      "visa_sponsorship": null,
-      "skills": [
-        "Motion Graphics"
-      ],
-      "experience": "",
-      "company_domain": "adzuna.co.za",
-      "company_linkedin": "https://www.linkedin.com/company/placements24",
-      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
-      "company_website": "https://adzuna.co.za",
-      "careers_email": "careers@adzuna.co.za",
-      "jobs_email": "jobs@adzuna.co.za"
-    },
-    {
-      "id": "6df6bb495cb8865c",
+      "id": "4553fbfaee2cd9a3",
       "title": "Motion Graphics Designer - Hybrid Work & Creative Growth",
       "company": "Placements24",
       "location": "Soweto",
@@ -3944,34 +4280,7 @@
       "salary_max": null,
       "date_posted": "2026-12-05T00:49:10+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5990038259?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=F3601F618643D70FF7F081AFF29723EC25DB4400",
-      "visa_sponsorship": null,
-      "skills": [
-        "Motion Graphics"
-      ],
-      "experience": "",
-      "company_domain": "adzuna.co.za",
-      "company_linkedin": "https://www.linkedin.com/company/placements24",
-      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
-      "company_website": "https://adzuna.co.za",
-      "careers_email": "careers@adzuna.co.za",
-      "jobs_email": "jobs@adzuna.co.za"
-    },
-    {
-      "id": "76a6e4b93071c661",
-      "title": "Motion Designer: Dynamic Visual Storyteller",
-      "company": "Placements24",
-      "location": "Bloemfontein",
-      "country": "South Africa",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Placements24 in Bloemfontein seeks a creative Motion Graphics Designer to craft engaging visuals for explainer videos, marketing content, social media campaigns and broadcast projects. You will translate concepts into dynamic animations, ensuring timing and brand alignment while collaborating with the creative team. Ideal candidates bring a strong eye for design, solid timing, and the ability to tell stories through motion. J-18808-Ljbffr",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-12-05T00:48:49+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5990036386?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=48E6075BFC97686B3AA3FAE28071BEC7EA976D20",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5990038259?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=F3601F618643D70FF7F081AFF29723EC25DB4400",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -4112,31 +4421,6 @@
       "jobs_email": "jobs@adzuna.es"
     },
     {
-      "id": "a48ab6adfb93462e",
-      "title": "Motion Control Systems Engineer — Digital Inkjet Innovation",
-      "company": "Efi",
-      "location": "Málaga",
-      "country": "Spain",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "EFI Inkjet Solutions in Spain is seeking an experienced Controls Engineer to architect and design motion and control systems for large-format digital inkjet printers. Responsibilities include programming PLCs and motion controllers, selecting and integrating motors and drives, designing to safety standards, developing engineering proposals, and supporting existing products. Candidates need relevant engineering education, controls experience, and strong technical knowledge. J-18808-Ljbffr",
-      "salary": "$35,000 – $50,000",
-      "salary_min": 35000,
-      "salary_max": 50000,
-      "date_posted": "2026-12-04T13:08:43+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.es/details/5989462095?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.es",
-      "company_linkedin": "https://www.linkedin.com/company/efi",
-      "company_twitter": "https://twitter.com/search?q=Efi+hiring",
-      "company_website": "https://adzuna.es",
-      "careers_email": "careers@adzuna.es",
-      "jobs_email": "jobs@adzuna.es"
-    },
-    {
       "id": "d3df9d331eff08af",
       "title": "Senior Video Editor & Motion Graphics Executive",
       "company": "Wildship Enterprises Private Limited",
@@ -4164,7 +4448,7 @@
       "jobs_email": "jobs@adzuna.in"
     },
     {
-      "id": "2b7f68ad2dae488a",
+      "id": "6fa39ab545a37035",
       "title": "Digital Designer & Motion Graphics Artist",
       "company": "Schlemmer & Associates Recruitment Specialists",
       "location": "South Africa",
@@ -4177,7 +4461,7 @@
       "salary_max": null,
       "date_posted": "2026-12-04T00:52:42+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5988705096?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=A9A06E4CF6272E0346406C7B082815DB5C60A629",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5988705096?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=A9A06E4CF6272E0346406C7B082815DB5C60A629",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -4189,7 +4473,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "908565abef90b821",
+      "id": "234d132f2acfc971",
       "title": "Digital Designer & Video Creator | Motion Graphics Pro",
       "company": "Schlemmer & Associates Recruitment Specialists",
       "location": "South Africa",
@@ -4202,7 +4486,7 @@
       "salary_max": null,
       "date_posted": "2026-12-04T00:50:05+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5988691440?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=67D164010AD898C3097AE947693736F765A65C5C",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5988691440?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=67D164010AD898C3097AE947693736F765A65C5C",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -4547,7 +4831,7 @@
       "jobs_email": "jobs@adzuna.pl"
     },
     {
-      "id": "c9541f7ebcef1814",
+      "id": "07c75baae0ef3dc9",
       "title": "Motion Graphics Designer: Create Engaging Visual Stories",
       "company": "Placements24",
       "location": "South Africa",
@@ -4560,7 +4844,7 @@
       "salary_max": null,
       "date_posted": "2026-12-03T00:54:14+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5986840021?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=9B52889F7D46B29DB62239C864071B5EB3CA7E99",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5986840021?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=9B52889F7D46B29DB62239C864071B5EB3CA7E99",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -4577,7 +4861,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "a933a423b7167543",
+      "id": "c04128d7a0e5219a",
       "title": "Graphic Designer - Digital Media & Motion Graphics",
       "company": "Placements24",
       "location": "Pietermaritzburg",
@@ -4590,7 +4874,7 @@
       "salary_max": null,
       "date_posted": "2026-12-03T00:53:49+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5986837657?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=B3D3C650A379B5AB02B8372FEA322D1B97C57B7B",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5986837657?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=B3D3C650A379B5AB02B8372FEA322D1B97C57B7B",
       "visa_sponsorship": null,
       "skills": [
         "Creative Suite"
@@ -4604,7 +4888,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "5174606a8b4be87c",
+      "id": "fb97c766e79381fb",
       "title": "Animator - 3D & Motion Graphics",
       "company": "Placements24",
       "location": "South Africa",
@@ -4617,7 +4901,7 @@
       "salary_max": null,
       "date_posted": "2026-12-03T00:53:21+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5986834811?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=5F024A454F06BD16A41F00BCB17C7D0F2AD9E781",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5986834811?se=Gtw3Xzf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=5F024A454F06BD16A41F00BCB17C7D0F2AD9E781",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -4631,7 +4915,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "f702597297330aa1",
+      "id": "8c3c411f637696b8",
       "title": "Remote 3D Animator & Motion Graphics Designer",
       "company": "Placements24",
       "location": "South Africa",
@@ -4644,7 +4928,7 @@
       "salary_max": null,
       "date_posted": "2026-12-03T00:52:55+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5986832188?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=9DBC2C13536023481A967278551DE81A15746D22",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5986832188?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=9DBC2C13536023481A967278551DE81A15746D22",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -4662,7 +4946,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "18c43ac757cf6b50",
+      "id": "8192fe4ffe88e92a",
       "title": "Senior Motion Graphics Designer & Animator — Elevate Visuals",
       "company": "Placements24",
       "location": "Rustenburg",
@@ -4675,7 +4959,7 @@
       "salary_max": null,
       "date_posted": "2026-12-03T00:50:31+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5986818274?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=AC7A38B2327EB1AD6B68756C9FA96C16056BEE0E",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5986818274?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=AC7A38B2327EB1AD6B68756C9FA96C16056BEE0E",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -4693,7 +4977,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "864cb14bc7b5d833",
+      "id": "ecb9fb54f0f976d7",
       "title": "Senior Motion Graphics Designer & Animator",
       "company": "Placements24",
       "location": "Rustenburg",
@@ -4706,7 +4990,7 @@
       "salary_max": null,
       "date_posted": "2026-12-03T00:49:33+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5986812635?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=4589760B6890E722617F9ECC56113930FB817196",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5986812635?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=4589760B6890E722617F9ECC56113930FB817196",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -4770,31 +5054,6 @@
       "company_website": "https://adzuna.in",
       "careers_email": "careers@adzuna.in",
       "jobs_email": "jobs@adzuna.in"
-    },
-    {
-      "id": "dddcf512096c330d",
-      "title": "Senior Motion Designer",
-      "company": "Fanatics Betting & Gaming",
-      "location": "New York",
-      "country": "United Kingdom",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Perfect for an experienced motion designer who can establish standards and mentor others in creating high-quality animations. What you will do Lead motion design for sportsbook mobile experiences Set motion direction for initiatives and develop concepts Partner with engineers to develop clear motion specifications What they look for Experience with motion design for mobile products Skill in creating transitions, micro-interactions, and feedback… Full job description and one-click apply on Keywo…",
-      "salary": "$44,007 – $44,007",
-      "salary_min": 44007.14,
-      "salary_max": 44007.14,
-      "date_posted": "2026-12-02T15:03:00+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.uk/jobs/details/5986402915?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.co.uk",
-      "company_linkedin": "https://www.linkedin.com/company/fanatics-betting---gaming",
-      "company_twitter": "https://twitter.com/search?q=Fanatics%20Betting%20%26%20Gaming+hiring",
-      "company_website": "https://adzuna.co.uk",
-      "careers_email": "careers@adzuna.co.uk",
-      "jobs_email": "jobs@adzuna.co.uk"
     },
     {
       "id": "18be9a84248c0ec3",
@@ -5006,7 +5265,7 @@
       "jobs_email": "jobs@adzuna.fr"
     },
     {
-      "id": "dc3e8ebd1df082b8",
+      "id": "f97ed9ab8aff86e1",
       "title": "Motion Graphic Designer for Short-Form Video",
       "company": "GrowthCharter",
       "location": "Johannesburg",
@@ -5019,7 +5278,7 @@
       "salary_max": null,
       "date_posted": "2026-12-01T00:45:12+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5983646046?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=E0F602354829F9531325891601C3E122456CF0D7",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5983646046?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=E0F602354829F9531325891601C3E122456CF0D7",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -5115,7 +5374,7 @@
       "jobs_email": "jobs@adzuna.es"
     },
     {
-      "id": "898ed8744ccd98ce",
+      "id": "2f04e9f1be833606",
       "title": "Motion Graphic Designer",
       "company": "Pedros Chicken",
       "location": "Durban",
@@ -5128,7 +5387,7 @@
       "salary_max": null,
       "date_posted": "2026-11-30T00:50:28+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5982872033?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=B54C42E77A6E6FE4BAA36D7A6081F9459F4C088C",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5982872033?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=B54C42E77A6E6FE4BAA36D7A6081F9459F4C088C",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -5142,7 +5401,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "654a706608e7b3fa",
+      "id": "e7ba9170baae1d2d",
       "title": "Graphic Designer & Motion Specialist",
       "company": "GrowthCharter",
       "location": "Johannesburg",
@@ -5155,7 +5414,7 @@
       "salary_max": null,
       "date_posted": "2026-11-30T00:49:35+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5982865301?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=2175AD4E635E088941B52C6C20A5D52F45E6B4E6",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5982865301?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=2175AD4E635E088941B52C6C20A5D52F45E6B4E6",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -5169,7 +5428,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "de9211e5bdb264b6",
+      "id": "08cbd79bcb3548d1",
       "title": "Remote Motion Graphics Designer for Brand Storytelling",
       "company": "Placements24",
       "location": "East London",
@@ -5182,7 +5441,7 @@
       "salary_max": null,
       "date_posted": "2026-11-30T00:49:29+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5982864274?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=7DB7DB256F591D372CD4428CEBDBE1D32D91E3D4",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5982864274?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=7DB7DB256F591D372CD4428CEBDBE1D32D91E3D4",
       "visa_sponsorship": null,
       "skills": [
         "After Effects",
@@ -5199,7 +5458,7 @@
       "jobs_email": "jobs@adzuna.co.za"
     },
     {
-      "id": "f1bf3165ed22ef02",
+      "id": "886b7f7c3eb63dfe",
       "title": "Remote Senior Media Designer - Motion, Video & Brand Storytelling",
       "company": "Bionic Talent",
       "location": "Polokwane",
@@ -5212,7 +5471,7 @@
       "salary_max": null,
       "date_posted": "2026-11-30T00:49:27+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.za/land/ad/5982863833?se=isI6iXP28RGLUtpdjKTqJQ&utm_medium=api&utm_source=435b7a0e&v=9C32AA62A92F290B89454B75C3087B746D5FB637",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5982863833?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=9C32AA62A92F290B89454B75C3087B746D5FB637",
       "visa_sponsorship": null,
       "skills": [
         "Motion Graphics"
@@ -5221,6 +5480,121 @@
       "company_domain": "adzuna.co.za",
       "company_linkedin": "https://www.linkedin.com/company/bionic-talent",
       "company_twitter": "https://twitter.com/search?q=Bionic%20Talent+hiring",
+      "company_website": "https://adzuna.co.za",
+      "careers_email": "careers@adzuna.co.za",
+      "jobs_email": "jobs@adzuna.co.za"
+    },
+    {
+      "id": "00f239726bfd5c69",
+      "title": "Senior Broadcast Motion Graphics Designer (Hybrid, Branding)",
+      "company": "Placements24",
+      "location": "South Africa",
+      "country": "South Africa",
+      "employment_type": "Full-time",
+      "work_type": "Hybrid",
+      "description": "About the Role Our client, a leading media production house located in Richards Bay, KwaZulu-Natal, is seeking a talented and experienced Senior Motion Graphics Designer to join their creative team. This is a prime opportunity to contribute your expertise to high-impact projects, including commercials, corporate videos, branding animations, and digital content. You will be responsible for conceptualizing, designing, and executing visually compelling motion graphics that elevate brand stories an…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-11-30T00:49:03+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5982860719?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=FAB30666DB1C66D8275B74439EE873024C639E68",
+      "visa_sponsorship": null,
+      "skills": [
+        "Motion Graphics"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.za",
+      "company_linkedin": "https://www.linkedin.com/company/placements24",
+      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
+      "company_website": "https://adzuna.co.za",
+      "careers_email": "careers@adzuna.co.za",
+      "jobs_email": "jobs@adzuna.co.za"
+    },
+    {
+      "id": "e863690437772b81",
+      "title": "Senior Broadcast Motion Graphics Designer - Remote",
+      "company": "Placements24",
+      "location": "South Africa",
+      "country": "South Africa",
+      "employment_type": "Full-time",
+      "work_type": "Remote",
+      "description": "Placements24 in Richards Bay, KwaZulu-Natal, is seeking a Senior Motion Graphics Designer to conceptualize, design, and deliver high-impact motion graphics for broadcast, digital and marketing materials. You will collaborate with directors, editors, and other creatives to bring visions to life using After Effects, Premiere Pro, and Cinema 4D, guiding projects from concept to final delivery while ensuring brand alignment. J-18808-Ljbffr",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-11-30T00:48:44+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5982857408?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=4CF5EACA799EE042B0EC37F559BF8E3D293EA524",
+      "visa_sponsorship": null,
+      "skills": [
+        "After Effects",
+        "Cinema 4D",
+        "Premiere Pro",
+        "Motion Graphics"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.za",
+      "company_linkedin": "https://www.linkedin.com/company/placements24",
+      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
+      "company_website": "https://adzuna.co.za",
+      "careers_email": "careers@adzuna.co.za",
+      "jobs_email": "jobs@adzuna.co.za"
+    },
+    {
+      "id": "dab7703d5610d192",
+      "title": "On-Air Motion Graphics Designer (Broadcast)",
+      "company": "Placements24",
+      "location": "South Africa",
+      "country": "South Africa",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Placements24 in Centurion, Gauteng, is seeking a skilled Broadcast Graphics Designer to shape on-air visuals and digital content. Based in a state-of-the-art facility, you will craft motion graphics, lower thirds, stings, and brand-consistent elements, collaborating with producers and editors to meet tight deadlines. You should have a Bachelor’s degree in Graphic Design or Motion Graphics, 4 years in broadcast graphics, strong After Effects/Photoshop/Illustrator skills, and familiarity with J-1…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-11-30T00:48:02+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5982852345?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=E8B1B5CA0B3521D6807703E813EF52BA9D940BC1",
+      "visa_sponsorship": null,
+      "skills": [
+        "After Effects",
+        "Illustrator",
+        "Photoshop",
+        "Motion Graphics"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.za",
+      "company_linkedin": "https://www.linkedin.com/company/placements24",
+      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
+      "company_website": "https://adzuna.co.za",
+      "careers_email": "careers@adzuna.co.za",
+      "jobs_email": "jobs@adzuna.co.za"
+    },
+    {
+      "id": "93b656876e1c93bd",
+      "title": "Remote Digital Graphic Designer (Web, Social & Motion)",
+      "company": "Placements24",
+      "location": "Benoni",
+      "country": "South Africa",
+      "employment_type": "Full-time",
+      "work_type": "Remote",
+      "description": "Placements24 is seeking a creative Graphic Designer with a digital focus to work remotely from Benoni. You will craft visuals for websites, social media, and digital campaigns, ensuring alignment with brand guidelines in a fully remote setting. The role emphasises digital design, motion graphics, and collaboration with marketing to deliver on-brand visuals across channels. Strong communication skills and proficiency in the Adobe Creative Suite are essential. J-18808-Ljbffr",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-11-30T00:46:27+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.co.za/land/ad/5982842370?se=GuC_Xzf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=B61E1A7F289C6F4B96009E7965D1F1B506B4E050",
+      "visa_sponsorship": null,
+      "skills": [
+        "Motion Graphics",
+        "Creative Suite"
+      ],
+      "experience": "",
+      "company_domain": "adzuna.co.za",
+      "company_linkedin": "https://www.linkedin.com/company/placements24",
+      "company_twitter": "https://twitter.com/search?q=Placements24+hiring",
       "company_website": "https://adzuna.co.za",
       "careers_email": "careers@adzuna.co.za",
       "jobs_email": "jobs@adzuna.co.za"
@@ -5667,7 +6041,7 @@
       "jobs_email": "jobs@adzuna.in"
     },
     {
-      "id": "a9ee3a3dc324b356",
+      "id": "b634fd88ae32d91a",
       "title": "3D Animator / Motion Designer",
       "company": "TurnerFox Recruitment",
       "location": "Harlow Wood",
@@ -5680,7 +6054,7 @@
       "salary_max": 28154.71,
       "date_posted": "2026-11-26T21:02:34+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.uk/jobs/land/ad/5980050649?se=iMARcHP28RGtX7yeciEipw&utm_medium=api&utm_source=435b7a0e&v=46C60BE904393F4DE4F35A3CE6C0C3A0C6B8D469",
+      "apply_url": "https://www.adzuna.co.uk/jobs/land/ad/5980050649?se=vAxTMDf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=46C60BE904393F4DE4F35A3CE6C0C3A0C6B8D469",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -5717,35 +6091,10 @@
       "jobs_email": "jobs@adzuna.de"
     },
     {
-      "id": "717f87af3669a625",
-      "title": "Creative UX/UI Designer (Motion Designer)_Torino",
-      "company": "Capgemini",
-      "location": "Torino",
-      "country": "Italy",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Capgemini Engineering In Capgemini Engineering, leader mondiale nei servizi di ingegneria, uniamo un team globale di talenti dell’ingegneria, scienza e tecnologia per aiutare le aziende più innovative del mondo a liberare il loro potenziale. Dai veicoli autonomi ai robot salva-vita, le nostre persone esperte in tecnologia digitale e software pensano fuori dagli schemi, offrendo servizi unici di ricerca e sviluppo e ingegneria in tutti i settori. Unisciti a noi per una carriera ricca di opportun…",
-      "salary": "$31,933 – $40,150",
-      "salary_min": 31933,
-      "salary_max": 40150,
-      "date_posted": "2026-11-26T12:51:15+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.it/details/5979552165?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.it",
-      "company_linkedin": "https://www.linkedin.com/company/capgemini",
-      "company_twitter": "https://twitter.com/search?q=Capgemini+hiring",
-      "company_website": "https://adzuna.it",
-      "careers_email": "careers@adzuna.it",
-      "jobs_email": "jobs@adzuna.it"
-    },
-    {
       "id": "dc3c5862c9df7887",
       "title": "Multimedia & Creative Designer: Visual Stories in Motion",
       "company": "Hitachi Energy Ltd.",
-      "location": "Sevilla",
+      "location": "Andalucía",
       "country": "Spain",
       "employment_type": "Freelance / Contract",
       "work_type": "On-site",
@@ -7031,32 +7380,7 @@
       "jobs_email": "jobs@adzuna.com.br"
     },
     {
-      "id": "f4bc5717f4d23edb",
-      "title": "Staff Motion Designer- Studio Central",
-      "company": "Deliveroo",
-      "location": "London",
-      "country": "United Kingdom",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team. About the Role At DoorDash we are redefining what it means to be a designer. We are building toward a team of makers, builders, and doers. Between 2005 and 2015, \"web designer\" became \"product designer\"…",
-      "salary": "$45,469 – $45,469",
-      "salary_min": 45469.34,
-      "salary_max": 45469.34,
-      "date_posted": "2026-11-19T09:42:46+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.co.uk/jobs/details/5971443855?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.co.uk",
-      "company_linkedin": "https://www.linkedin.com/company/deliveroo",
-      "company_twitter": "https://twitter.com/search?q=Deliveroo+hiring",
-      "company_website": "https://adzuna.co.uk",
-      "careers_email": "careers@adzuna.co.uk",
-      "jobs_email": "jobs@adzuna.co.uk"
-    },
-    {
-      "id": "576d66d8a0a29d09",
+      "id": "b2b230f82792038a",
       "title": "Motion Designer (m/w/d) - Freelancer auf Projektbasis vor Ort",
       "company": "Agentur, Werbung, Marketing & PR Karriere",
       "location": "Deutschland",
@@ -7069,7 +7393,7 @@
       "salary_max": null,
       "date_posted": "2026-11-19T08:43:45+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.de/land/ad/5971275520?se=MNlEd3P28RGjhp903-5eUw&utm_medium=api&utm_source=435b7a0e&v=6BCFA6610AB5E7F81DBEA6C86943694347AF3E67",
+      "apply_url": "https://www.adzuna.de/land/ad/5971275520?se=rr0tRDf38RGuN8JhOJDfow&utm_medium=api&utm_source=435b7a0e&v=6BCFA6610AB5E7F81DBEA6C86943694347AF3E67",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -7206,7 +7530,32 @@
       "jobs_email": "jobs@adzuna.fr"
     },
     {
-      "id": "b91994bf9a604e01",
+      "id": "212e17270ecd5ef6",
+      "title": "Designer Digital e Motion Júnior",
+      "company": "Importante empresa do setor",
+      "location": "Brasil",
+      "country": "Brazil",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Designer Digital e Motion Júnior Cargo: Designer Digital e Motion Júnior Endereço: Av. das Nações Unidas - Várzea de Baixo, São Paulo - SP, 04730-090 Horário de trabalho: 09h00 ás 18h00 Remuneração: Salário Benefícios Contrato de trabalho: CLT, efetivo Como será o seu dia a dia: Criar peças em motion design e animação para redes sociais, e-commerce e CRM. ✂️ Editar vídeos: cortes, montagem, legendas, trilha, adaptação de formatos (Reels, Stories, TikTok, YouTube). Produzir peças estáticas pa…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-11-18T14:54:57+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.com.br/details/5970661366?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.com.br",
+      "company_linkedin": "https://www.linkedin.com/company/importante-empresa-do-setor",
+      "company_twitter": "https://twitter.com/search?q=Importante%20empresa%20do%20setor+hiring",
+      "company_website": "https://adzuna.com.br",
+      "careers_email": "careers@adzuna.com.br",
+      "jobs_email": "jobs@adzuna.com.br"
+    },
+    {
+      "id": "5ae90e63e419c028",
       "title": "Motion Designer - Internship",
       "company": "AbbVie",
       "location": "Boulogne-Billancourt",
@@ -7219,7 +7568,7 @@
       "salary_max": null,
       "date_posted": "2026-11-18T08:00:14+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.fr/land/ad/5969961552?se=6HnLeXP28RGSCe0hnxOY1A&utm_medium=api&utm_source=435b7a0e&v=851DE9C644166A2B99E2A96E90ED6010F70A9438",
+      "apply_url": "https://www.adzuna.fr/details/5969961552?utm_medium=api&utm_source=435b7a0e",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -7229,31 +7578,6 @@
       "company_website": "https://adzuna.fr",
       "careers_email": "careers@adzuna.fr",
       "jobs_email": "jobs@adzuna.fr"
-    },
-    {
-      "id": "d6a855088f3b6eba",
-      "title": "Social Motion Designer (all genders)",
-      "company": "Publicis Groupe",
-      "location": "Hamburg",
-      "country": "Germany",
-      "employment_type": "Internship",
-      "work_type": "On-site",
-      "description": "Unternehmensbeschreibung Digitas ist eine der grten deutschen Digitalagenturen und Teil des internationalen Digitas-Netzwerks innerhalb der Publicis Groupe, einem der weltweit fhrenden Kommunikationsanbieter. Mehr als 550 Expert*innen in Berlin, Dsseldorf, Frankfurt, Hamburg, Kln und Mnchen nutzen die Macht der Verbindungen, um Mittels der Expertise aus Marketing und Technologie einen positiven Impact zu erzielen. Ziel ist es, die Relevanz von Marken in einer fragmentierten, digitalen Welt zu s…",
-      "salary": "",
-      "salary_min": null,
-      "salary_max": null,
-      "date_posted": "2026-11-18T07:54:45+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.de/details/5969949242?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.de",
-      "company_linkedin": "https://www.linkedin.com/company/publicis-groupe",
-      "company_twitter": "https://twitter.com/search?q=Publicis%20Groupe+hiring",
-      "company_website": "https://adzuna.de",
-      "careers_email": "careers@adzuna.de",
-      "jobs_email": "jobs@adzuna.de"
     },
     {
       "id": "09e610bac05bf8da",
@@ -7437,7 +7761,7 @@
       "jobs_email": "jobs@adzuna.com.au"
     },
     {
-      "id": "2f0f651a420ac21a",
+      "id": "38f097541ea771fa",
       "title": "Senior Motion Designer",
       "company": "Scopely España",
       "location": "Barcelona",
@@ -7450,7 +7774,7 @@
       "salary_max": null,
       "date_posted": "2026-11-14T16:55:24+00:00",
       "source": "Adzuna",
-      "apply_url": "https://www.adzuna.es/land/ad/5966056763?se=_rBni3P28RG4J7NKyxPhew&utm_medium=api&utm_source=435b7a0e&v=C8D4D586D5F3F366EAFA0640605E3ADD18A926FA",
+      "apply_url": "https://www.adzuna.es/land/ad/5966056763?se=XPsiaDf38RGz0YU8G7vPjw&utm_medium=api&utm_source=435b7a0e&v=C8D4D586D5F3F366EAFA0640605E3ADD18A926FA",
       "visa_sponsorship": null,
       "skills": [],
       "experience": "",
@@ -7589,31 +7913,6 @@
       "jobs_email": "jobs@adzuna.es"
     },
     {
-      "id": "3429688e8affdb9d",
-      "title": "Creative Specialist, Graphic Design & Motion",
-      "company": "Equinix",
-      "location": "Canada",
-      "country": "Canada",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Who are we? Equinix is the world’s digital infrastructure company®, shortening the path to connectivity to enable the innovations that enrich our work, life and planet. A place where bold ideas are welcomed, human connection is valued, and everyone has the opportunity to shape their future. A career at Equinix means being at the center of shaping what comes next and amplifying customer value through innovation and impact. You’ll work across teams, influence key decisions, and help shape the pat…",
-      "salary": "$67,000 – $101,000",
-      "salary_min": 67000,
-      "salary_max": 101000,
-      "date_posted": "2026-11-14T05:08:24+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.ca/details/5965600849?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.ca",
-      "company_linkedin": "https://www.linkedin.com/company/equinix",
-      "company_twitter": "https://twitter.com/search?q=Equinix+hiring",
-      "company_website": "https://adzuna.ca",
-      "careers_email": "careers@adzuna.ca",
-      "jobs_email": "jobs@adzuna.ca"
-    },
-    {
       "id": "d436b4ad83a76b45",
       "title": "Designer Digital e Motion Júnior",
       "company": "Confidencial",
@@ -7662,6 +7961,31 @@
       "company_website": "https://adzuna.de",
       "careers_email": "careers@adzuna.de",
       "jobs_email": "jobs@adzuna.de"
+    },
+    {
+      "id": "88a02e1c8152476d",
+      "title": "Graphiste - Motion - Designer H/F - Mairie d'EVRY COURCOURONNES",
+      "company": "Fonction Publique Territoriale",
+      "location": "Évry-Courcouronnes",
+      "country": "France",
+      "employment_type": "Full-time",
+      "work_type": "On-site",
+      "description": "Vos missions en quelques mots Sous l’autorité du responsable du studio, le graphiste conçoit des univers graphiques qu’il décline en une série des supports de communication web et print, fixe ou en mouvement (motion design ou animation). Il réalise également des maquettes pour des supports print spécifiques comme des hors-série, des guides, etc. Il est expert dans son domaine et propose des traitements différenciés en fonction des médias et des cibles. - Concevoir des univers visuels à partir d…",
+      "salary": "",
+      "salary_min": null,
+      "salary_max": null,
+      "date_posted": "2026-11-13T17:30:57+00:00",
+      "source": "Adzuna",
+      "apply_url": "https://www.adzuna.fr/details/5964753892?utm_medium=api&utm_source=435b7a0e",
+      "visa_sponsorship": null,
+      "skills": [],
+      "experience": "",
+      "company_domain": "adzuna.fr",
+      "company_linkedin": "https://www.linkedin.com/company/fonction-publique-territoriale",
+      "company_twitter": "https://twitter.com/search?q=Fonction%20Publique%20Territoriale+hiring",
+      "company_website": "https://adzuna.fr",
+      "careers_email": "careers@adzuna.fr",
+      "jobs_email": "jobs@adzuna.fr"
     },
     {
       "id": "d82beb3a9fdc100f",
@@ -7882,31 +8206,6 @@
       "jobs_email": "jobs@adzuna.es"
     },
     {
-      "id": "4adaea3ead3168a3",
-      "title": "Lead Motion & Graphic Designer",
-      "company": "TripleTen",
-      "location": "Madrid",
-      "country": "Spain",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "TripleTen busca un perfil de Lead Motion & Graphic Designer para su equipo de Curriculum, en una oferta de tiempo completo y remota . El puesto combina diseño visual y motion con liderazgo de equipo, con foco en convertir conceptos técnicos complejos en experiencias de aprendizaje claras, calmadas y eficaces. Qué hará Diseñará materiales de aprendizaje: gráficos , animaciones , piezas de motion y vídeos explicativos junto con Learning Experience Designers, desde el concepto y el storyboard hast…",
-      "salary": "$42,000 – $62,000",
-      "salary_min": 42000,
-      "salary_max": 62000,
-      "date_posted": "2026-11-12T12:21:51+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.es/details/5962999776?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.es",
-      "company_linkedin": "https://www.linkedin.com/company/tripleten",
-      "company_twitter": "https://twitter.com/search?q=TripleTen+hiring",
-      "company_website": "https://adzuna.es",
-      "careers_email": "careers@adzuna.es",
-      "jobs_email": "jobs@adzuna.es"
-    },
-    {
       "id": "38efc166bff8e7f9",
       "title": "Motion Graphic Designer Intern",
       "company": "Gmedia",
@@ -8034,31 +8333,6 @@
       "company_website": "https://adzuna.ca",
       "careers_email": "careers@adzuna.ca",
       "jobs_email": "jobs@adzuna.ca"
-    },
-    {
-      "id": "6a9fa44520f8bd2f",
-      "title": "Mechatronic Design Lead - Automation & Motion Control",
-      "company": "VDL Enabling Technologies Group ",
-      "location": "Singapore",
-      "country": "Singapore",
-      "employment_type": "Full-time",
-      "work_type": "On-site",
-      "description": "Workable is seeking a Lead Mechatronic Design Engineer to act as the technical lead for machine automation, motion control, test equipment and qualification tooling in semiconductor manufacturing and other high-tech settings. You will own controls and automation across the product lifecycle, provide technical leadership and mentor engineers while advancing our automation competence within the organization. J-18808-Ljbffr",
-      "salary": "$1,800 – $2,520",
-      "salary_min": 1800,
-      "salary_max": 2520,
-      "date_posted": "2026-11-10T17:23:56+00:00",
-      "source": "Adzuna",
-      "apply_url": "https://www.adzuna.sg/details/5960187968?utm_medium=api&utm_source=435b7a0e",
-      "visa_sponsorship": null,
-      "skills": [],
-      "experience": "",
-      "company_domain": "adzuna.sg",
-      "company_linkedin": "https://www.linkedin.com/company/vdl-enabling-technologies-group",
-      "company_twitter": "https://twitter.com/search?q=VDL%20Enabling%20Technologies%20Group%20+hiring",
-      "company_website": "https://adzuna.sg",
-      "careers_email": "careers@adzuna.sg",
-      "jobs_email": "jobs@adzuna.sg"
     },
     {
       "id": "4792e4dfbbb3d86b",
